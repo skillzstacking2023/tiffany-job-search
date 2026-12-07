@@ -162,9 +162,9 @@
     "posted": "2026-11-30",
     "postedDate": "2026-11-30",
     "expiresOn": "",
-    "verified": "2026-12-02",
-    "lastVerified": "2026-12-02",
-    "verifiedNote": "Read GDIT Workday posting via tenant CXS and the posting page 2026-12-02: canApply true, start date 2026-11-30, job family Executives, Telecommuting Options: Hybrid, Work Location USA VA Herndon, travel less than 10%, a current clearance must be held, 15+ years of IC or defense experience including capture, likely salary range $259,250-$350,750.",
+    "verified": "2026-12-07",
+    "lastVerified": "2026-12-07",
+    "verifiedNote": "Read GDIT Workday posting via tenant CXS and the posting page 2026-12-02: canApply true, start date 2026-11-30, job family Executives, Telecommuting Options: Hybrid, Work Location USA VA Herndon, travel less than 10%, a current clearance must be held, 15+ years of IC or defense experience including capture, likely salary range $259,250-$350,750. Re-verified via GDIT Workday tenant CXS 2026-12-07: still open (canApply true), Herndon VA location, onsite/hybrid wording and posted pay range $259,250-$350,750 unchanged.",
     "fit": {
       "leadership": 5,
       "domain": 3,
@@ -236,100 +236,6 @@
   },
   {
     "id": 6,
-    "key": "gdit--director-cyber-growth-support-delivery-enablement--falls-church-va",
-    "track": "Executive",
-    "score": 70,
-    "title": "Director, Cyber Growth Support & Delivery Enablement",
-    "company": "General Dynamics Information Technology",
-    "sector": "Defense",
-    "level": "Director",
-    "location": "Falls Church, VA",
-    "workModel": "Cleared site - limited telework",
-    "salary": "$187,179-$241,500 (posted range)",
-    "salaryMin": 187179,
-    "salaryMax": 241500,
-    "roleType": "Growth / Capture",
-    "priority": "Stretch",
-    "clearance": "Active Required",
-    "url": "https://gdit.wd5.myworkdayjobs.com/External_Career_Site/job/USA-VA-Falls-Church/DEF-CTO-Cyber-Capability-Lead_RQ223559-1",
-    "notes": "Director leading a defined cyber practice in the Defense CTO organization - sell, do and manage: curate offerings, support pursuits and solutioning, and enable delivery - reports to a Solutions Sr. Director and leads a remote team - your capture-to-execution and cyber risk background map to the growth and delivery halves; the offensive, OT/ICS and weapons-platform cyber offerings are a stretch beyond your RMF and controls-assessment depth - travel 25-50% - posted 2026-11-16",
-    "posted": "2026-11-16",
-    "postedDate": "2026-11-16",
-    "expiresOn": "",
-    "verified": "2026-12-02",
-    "lastVerified": "2026-12-02",
-    "verifiedNote": "Read GDIT Workday detail via tenant CXS 2026-11-18: canApply true, Posted 2 Days Ago (start 2026-11-16), Telecommuting Options: Hybrid, Work Location USA VA Falls Church, travel 25-50%, Secret clearance to possess, 10+ years experience, likely salary range $187,179-$241,500. Re-verified on the GDIT Workday posting page 2026-11-23: Apply button live, Posted 7 Days Ago, Telecommuting Options: Hybrid, Work Location USA VA Falls Church, travel 25-50%, likely salary range $187,179-$241,500 unchanged. Re-verified GDIT tenant CXS 2026-11-27: canApply true, start 2026-11-16, Telecommuting Options: Hybrid, Work Location USA VA Falls Church, travel 25-50%, likely salary range $187,179-$241,500 unchanged. Re-verified GDIT tenant CXS 2026-12-02: canApply true, start 2026-11-16, Telecommuting Options: Hybrid, Work Location USA VA Falls Church, travel 25-50%, likely salary range $187,179-$241,500 unchanged.",
-    "fit": {
-      "leadership": 4,
-      "domain": 3,
-      "remote": 3,
-      "comp": 3,
-      "industry": 4
-    },
-    "fitNotes": {
-      "leadership": "Leads a cyber practice and a remote team, reporting to a Solutions Sr. Director.",
-      "domain": "Zero Trust, offensive/defensive cyber, OT/ICS and platform cyber offerings plus growth support - overlaps your cyber risk and business development work, but the offensive and weapons-platform focus is outside your core.",
-      "remote": "Posting states Telecommuting Options: Hybrid, Work Location USA VA Falls Church, travel 25-50%.",
-      "comp": "Posted range $187,179-$241,500; the maximum clears the track floor.",
-      "industry": "Defense CTO organization of a large integrator."
-    },
-    "intel": {
-      "size": "Not determined",
-      "hq": "Falls Church, VA",
-      "remotePolicy": "Hybrid per posting",
-      "news": "Not determined",
-      "levelHistory": "Not determined"
-    }
-  },
-  {
-    "id": 7,
-    "key": "gdit--director-cyber-engineering-prototyping-demonstrations--remote",
-    "track": "Executive",
-    "score": 68,
-    "title": "Director, Cyber Engineering, Prototyping & Demonstrations",
-    "company": "General Dynamics Information Technology",
-    "sector": "Defense",
-    "level": "Director",
-    "location": "Remote - US",
-    "workModel": "Remote",
-    "salary": "$221,000-$299,000 (posted range)",
-    "salaryMin": 221000,
-    "salaryMax": 299000,
-    "roleType": "Cybersecurity",
-    "priority": "Stretch",
-    "clearance": "Active Required",
-    "url": "https://gdit.wd5.myworkdayjobs.com/External_Career_Site/job/Any-Location--Remote/Director--Cyber-Engineering--Prototyping---Demonstrations_RQ232376-2",
-    "notes": "Director in the Defense CTO division leading engineering, integration, technical validation and demonstration of cyber capabilities - fully remote with 25-50% travel - more engineering-hands-on than your risk and delivery leadership, so a stretch - your active clearance is a differentiator",
-    "posted": "2026-11-20",
-    "postedDate": "2026-11-20",
-    "expiresOn": "",
-    "verified": "2026-12-04",
-    "lastVerified": "2026-12-04",
-    "verifiedNote": "Read GDIT Workday detail via tenant CXS 2026-11-20: canApply true, start 2026-11-20, Telecommuting Options: Remote, Work Location Any Location / Remote, travel 25-50%, Secret to possess and a higher clearance to obtain, likely salary range $221,000-$299,000. Re-verified GDIT tenant CXS 2026-11-25: canApply true, location, work-location wording and posted pay range unchanged. Re-verified via the employer's own posting 2026-11-30: still open (Workday canApply true / SAIC page live), location and posted pay range unchanged. Re-verified via GDIT Workday tenant CXS 2026-12-04: still open (canApply true), location and posted pay range unchanged.",
-    "fit": {
-      "leadership": 4,
-      "domain": 3,
-      "remote": 5,
-      "comp": 5,
-      "industry": 4
-    },
-    "fitNotes": {
-      "leadership": "Director leading cyber engineering, prototyping and demonstration work for the Defense CTO division.",
-      "domain": "Cyber security architecture and lead engineering are the named skills - adjacent to your cyber risk work but more technical.",
-      "remote": "Posting states Telecommuting Options: Remote, Work Location Any Location / Remote, travel 25-50%.",
-      "comp": "Posted range $221,000-$299,000; well above the track floor.",
-      "industry": "Defense division of a large integrator."
-    },
-    "intel": {
-      "size": "Not determined",
-      "hq": "Falls Church, VA",
-      "remotePolicy": "Remote per posting",
-      "news": "Not determined",
-      "levelHistory": "Not determined"
-    }
-  },
-  {
-    "id": 8,
     "key": "parsons--portfolio-director-navfac-us-coast-guard--remote-us",
     "track": "Executive",
     "score": 66,
@@ -376,101 +282,7 @@
     }
   },
   {
-    "id": 9,
-    "key": "gdit--sr-solutions-director-intelligence-homeland-security--herndon-va",
-    "track": "Executive",
-    "score": 66,
-    "title": "Sr. Solutions Director - Intelligence & Homeland Security",
-    "company": "General Dynamics Information Technology",
-    "sector": "Defense",
-    "level": "Senior Director",
-    "location": "Herndon, VA",
-    "workModel": "Cleared site - limited telework",
-    "salary": "$247,237-$334,497 (posted range)",
-    "salaryMin": 247237,
-    "salaryMax": 334497,
-    "roleType": "Growth / Capture",
-    "priority": "Stretch",
-    "clearance": "Active Required",
-    "url": "https://gdit.wd5.myworkdayjobs.com/External_Career_Site/job/USA-VA-Herndon/Sr-Solutions-Director---Intelligence---Homeland-Security_RQ226241-1",
-    "notes": "Solutions architect director in the IHS CTO organization driving technical solutions for complex strategic deals - more solution architecture than program leadership - Herndon VA hybrid, 10-25% travel - your active clearance is a differentiator - strong band",
-    "posted": "2026-11-05",
-    "postedDate": "2026-11-05",
-    "expiresOn": "",
-    "verified": "2026-12-04",
-    "lastVerified": "2026-12-04",
-    "verifiedNote": "Read GDIT Workday detail via tenant CXS 2026-11-11: canApply true, Posted 6 Days Ago (start 2026-11-05), Telecommuting Options: Hybrid, Work Location USA VA Herndon, travel 10-25%, active clearance required, likely salary range $247,237-$334,497. Re-verified GDIT tenant CXS 2026-11-16: canApply true, Posted 11 Days Ago (start 2026-11-05), Telecommuting Options: Hybrid, Herndon VA, range $247,237-$334,497 unchanged. Re-verified GDIT tenant CXS 2026-11-20: canApply true, location, telecommuting option and likely salary range unchanged. Re-verified GDIT tenant CXS 2026-11-25: canApply true, location, work-location wording and posted pay range unchanged. Re-verified via the employer's own posting 2026-11-30: still open (Workday canApply true / SAIC page live), location and posted pay range unchanged. Re-verified via GDIT Workday tenant CXS 2026-12-04: still open (canApply true), location and posted pay range unchanged.",
-    "fit": {
-      "leadership": 3,
-      "domain": 3,
-      "remote": 4,
-      "comp": 5,
-      "industry": 4
-    },
-    "fitNotes": {
-      "leadership": "Senior technical solutioning role supporting deal teams; limited direct line leadership described.",
-      "domain": "Technical solution design for intelligence and homeland deals - your proposal and security-controls background helps, but this leans architect.",
-      "remote": "Posting states Telecommuting Options: Hybrid, Work Location USA VA Herndon, travel 10-25%.",
-      "comp": "Posted range $247,237-$334,497; the minimum already clears the track floor.",
-      "industry": "Intelligence and homeland security division of a large integrator."
-    },
-    "intel": {
-      "size": "Not determined",
-      "hq": "Falls Church, VA",
-      "remotePolicy": "Hybrid per posting",
-      "news": "Not determined",
-      "levelHistory": "Not determined"
-    }
-  },
-  {
-    "id": 10,
-    "key": "caci--director-business-development-space--reston-va",
-    "track": "Executive",
-    "score": 65,
-    "title": "Director, Business Development-Space",
-    "company": "CACI",
-    "sector": "Defense",
-    "level": "Director",
-    "location": "Reston, VA (one of five listed onsite locations)",
-    "workModel": "Onsite - cleared site",
-    "salary": "$137,400-$302,300 (posted range)",
-    "salaryMin": 137400,
-    "salaryMax": 302300,
-    "roleType": "Growth / Capture",
-    "priority": "Stretch",
-    "clearance": "Active Required",
-    "url": "https://caci.wd1.myworkdayjobs.com/External/job/Danbury-CT-US/Director--Business-Development-Space_333035",
-    "notes": "BD director for the space market - Reston VA is one of five listed locations - your capture experience applies but the space market is new territory for you - local travel up to 25%",
-    "posted": "2026-11-06",
-    "postedDate": "2026-11-06",
-    "expiresOn": "",
-    "verified": "2026-12-04",
-    "lastVerified": "2026-12-04",
-    "verifiedNote": "Read CACI Workday detail via tenant CXS 2026-11-16: canApply true, start 2026-11-06, remoteType Onsite, locations Danbury CT plus Concord MA, Reston VA, Rochester NY and Florham Park NJ, clearance required to start, travel up to 25% local, range $137,400-$302,300. Re-verified CACI tenant CXS 2026-11-20: canApply true, location and posted pay range unchanged. Re-verified CACI tenant CXS 2026-11-25: canApply true, location, work-location wording and posted pay range unchanged. Re-verified via the employer's own posting 2026-11-30: still open (Workday canApply true / SAIC page live), location and posted pay range unchanged. Re-verified via CACI Workday tenant CXS 2026-12-04: still open (canApply true), location and posted pay range unchanged.",
-    "fit": {
-      "leadership": 4,
-      "domain": 2,
-      "remote": 3,
-      "comp": 4,
-      "industry": 3
-    },
-    "fitNotes": {
-      "leadership": "Director-level business development owner.",
-      "domain": "Space-market BD - your capture process skills transfer but the market is new to you.",
-      "remote": "Posting is onsite (remoteType Onsite) with Reston VA among five listed locations.",
-      "comp": "Posted range $137,400-$302,300; the maximum clears the track floor.",
-      "industry": "Space business of a defense integrator."
-    },
-    "intel": {
-      "size": "Not determined",
-      "hq": "Reston, VA",
-      "remotePolicy": "Onsite per posting",
-      "news": "Not determined",
-      "levelHistory": "Not determined"
-    }
-  },
-  {
-    "id": 11,
+    "id": 7,
     "key": "parsons--senior-growth-director--remote",
     "track": "Executive",
     "score": 65,
@@ -517,7 +329,101 @@
     }
   },
   {
-    "id": 12,
+    "id": 8,
+    "key": "caci--director-business-development-space--reston-va-333018",
+    "track": "Executive",
+    "score": 65,
+    "title": "Director, Business Development-Space",
+    "company": "CACI",
+    "sector": "Defense",
+    "level": "Director",
+    "location": "Reston, VA",
+    "workModel": "Onsite - cleared site",
+    "salary": "$158,000-$347,600 (posted range)",
+    "salaryMin": 158000,
+    "salaryMax": 347600,
+    "roleType": "Growth / Capture",
+    "priority": "Stretch",
+    "clearance": "Active Required",
+    "url": "https://caci.wd1.myworkdayjobs.com/External/job/Reston-VA-US/Director--Business-Development-Space_333018",
+    "notes": "Senior BD director driving growth for the Sensemaking division of the Space line of business - your capture-to-execution and opportunity-owner experience transfers, but the space market is new territory for you - onsite in Reston VA with up to 25% local travel - your active clearance is a differentiator",
+    "posted": "2026-11-24",
+    "postedDate": "2026-11-24",
+    "expiresOn": "",
+    "verified": "2026-12-07",
+    "lastVerified": "2026-12-07",
+    "verifiedNote": "Read CACI Workday detail via tenant CXS 2026-12-07: canApply true, start date 2026-11-24, remoteType Onsite, location Reston VA, travel up to 25% local, clearance required to start, posted range $158,000-$347,600. Body describes leading BD for a space portfolio division.",
+    "fit": {
+      "leadership": 4,
+      "domain": 2,
+      "remote": 3,
+      "comp": 4,
+      "industry": 3
+    },
+    "fitNotes": {
+      "leadership": "Director-level business development owner for a division of a line of business.",
+      "domain": "Space-market BD - your capture process skills transfer but the market is new to you.",
+      "remote": "Requisition is marked Onsite (remoteType Onsite) in Reston, VA with up to 25% local travel.",
+      "comp": "Posted range $158,000-$347,600; the maximum clears the track floor.",
+      "industry": "Space business of a defense integrator."
+    },
+    "intel": {
+      "size": "Not determined",
+      "hq": "Reston, VA",
+      "remotePolicy": "Onsite per posting",
+      "news": "Not determined",
+      "levelHistory": "Not determined"
+    }
+  },
+  {
+    "id": 9,
+    "key": "saic--director-business-development-defense-civil-space-market--remote-va",
+    "track": "Executive",
+    "score": 65,
+    "title": "Director, Business Development - Defense/Civil Space Market",
+    "company": "SAIC",
+    "sector": "Defense",
+    "level": "Director",
+    "location": "Remote - VA (DMV preferred)",
+    "workModel": "Remote",
+    "salary": "$240,001-$280,000 (target range)",
+    "salaryMin": 240001,
+    "salaryMax": 280000,
+    "roleType": "Growth / Capture",
+    "priority": "Stretch",
+    "clearance": "Eligible/Sponsor",
+    "url": "https://jobs.saic.com/jobs/18538230-director-business-development-defense-slash-civil-space-market",
+    "notes": "Director leading BD for Space Force battle management and command-and-control opportunities, reporting to the VP of Defense/Civil Space BD - remote with DMV preferred, 10% travel - strong band - but the posting asks for 15+ years of space-market BD and an existing Space Force network, which is the gap you would have to argue around",
+    "posted": "2026-12-02",
+    "postedDate": "2026-12-02",
+    "expiresOn": "",
+    "verified": "2026-12-07",
+    "lastVerified": "2026-12-07",
+    "verifiedNote": "Read the jobs.saic.com posting 2026-12-07: page live with Apply Now, Date Posted Dec 2, 2026, location Remote Work VA, Potential for Remote Work: Remote, body states the position can be remote with preference for DMV, CO and CA, travel 10%, must be immediately eligible for a Top Secret clearance, target salary range $240,001-$280,000, accepts applications on an ongoing basis.",
+    "fit": {
+      "leadership": 4,
+      "domain": 2,
+      "remote": 5,
+      "comp": 4,
+      "industry": 3
+    },
+    "fitNotes": {
+      "leadership": "Director owning strategy, pipeline and capture for a market segment.",
+      "domain": "Capture, teaming and price-to-win skills transfer; the posting wants 15+ years of space-market BD and Space Force contacts, which is a gap.",
+      "remote": "Posting states Potential for Remote Work: Remote and that the position can be remote with preference for candidates in the DMV, CO and CA.",
+      "comp": "Target salary range $240,001-$280,000; the full range clears the track floor.",
+      "industry": "Space business of a defense integrator."
+    },
+    "intel": {
+      "size": "Approximately 23,000 employees per posting",
+      "hq": "Reston, VA",
+      "remotePolicy": "Remote per posting",
+      "news": "Not determined",
+      "levelHistory": "Not determined"
+    }
+  },
+  {
+    "id": 10,
     "key": "gdit--program-manager--herndon-va",
     "track": "PM / RMF",
     "score": 78,
@@ -564,7 +470,7 @@
     }
   },
   {
-    "id": 13,
+    "id": 11,
     "key": "gdit--it-program-manager--chantilly-va",
     "track": "PM / RMF",
     "score": 76,
@@ -611,7 +517,7 @@
     }
   },
   {
-    "id": 14,
+    "id": 12,
     "key": "leidos--it-infrastructure-agile-program-manager--bethesda-md",
     "track": "PM / RMF",
     "score": 75,
@@ -658,7 +564,7 @@
     }
   },
   {
-    "id": 15,
+    "id": 13,
     "key": "leidos--senior-program-manager-network-telecommunications-operations--washington-dc",
     "track": "PM / RMF",
     "score": 74,
@@ -705,54 +611,7 @@
     }
   },
   {
-    "id": 16,
-    "key": "saic--cloud-and-rmf-cyber-lead--alexandria-va",
-    "track": "PM / RMF",
-    "score": 73,
-    "title": "Cloud and RMF Cyber Lead",
-    "company": "SAIC",
-    "sector": "Defense",
-    "level": "Senior / Lead",
-    "location": "Alexandria, VA",
-    "workModel": "Onsite - cleared site",
-    "salary": "$160,001-$200,000 (target range)",
-    "salaryMin": 160001,
-    "salaryMax": 200000,
-    "roleType": "RMF / A&A",
-    "priority": "Stretch",
-    "clearance": "Active Required",
-    "url": "https://jobs.saic.com/jobs/18433084-cloud-and-rmf-cyber-lead",
-    "notes": "Cyber Lead for secure Azure and on-prem DoD environments - RMF/ATO leadership, guides a small team and briefs senior government stakeholders - onsite at the Mark Center in Alexandria VA - strong RMF overlap, hands-on and a step down in managed scope",
-    "posted": "2026-11-05",
-    "postedDate": "2026-11-05",
-    "expiresOn": "",
-    "verified": "2026-12-04",
-    "lastVerified": "2026-12-04",
-    "verifiedNote": "Read jobs.saic.com posting 2026-11-11: Apply Now live, Date Posted Nov 5, 2026, states onsite at the Mark Center in Alexandria VA, Potential for Remote Work: On-Site, active Secret clearance, target salary range $160,001-$200,000. Re-verified jobs.saic.com page read 2026-11-16: live with Apply Now, datePosted 2026-11-05, Alexandria VA, Potential for Remote Work: On-Site, target range $160,001-$200,000 unchanged. Re-verified jobs.saic.com posting 2026-11-20: page live with Apply link, target salary range and location unchanged. Re-read the jobs.saic.com posting 2026-11-25: page live with Apply Now, target salary range and Potential for Remote Work field unchanged. Date Posted now shows Nov 19, 2026; the first-seen posted date 2026-11-05 is retained. Re-verified via the employer's own posting 2026-11-30: still open (Workday canApply true / SAIC page live), location and posted pay range unchanged. Re-verified via jobs.saic.com posting page 2026-12-04: still open (page live, no closed notice), location and posted pay range unchanged. Page Date Posted now shows a later refresh date; original posted date kept.",
-    "fit": {
-      "leadership": 3,
-      "domain": 5,
-      "remote": 3,
-      "comp": 3,
-      "industry": 4
-    },
-    "fitNotes": {
-      "leadership": "Guides a small team and serves as primary cyber point of contact.",
-      "domain": "RMF/ATO leadership and cloud security strategy - directly matches your RMF and controls background.",
-      "remote": "Posting states the position will be onsite at the Mark Center in Alexandria VA.",
-      "comp": "Target range $160,001-$200,000; the maximum clears the track floor.",
-      "industry": "DoD mission IT."
-    },
-    "intel": {
-      "size": "Not determined",
-      "hq": "Reston, VA",
-      "remotePolicy": "On-site per posting",
-      "news": "Not determined",
-      "levelHistory": "Not determined"
-    }
-  },
-  {
-    "id": 17,
+    "id": 14,
     "key": "leidos--deputy-program-manager-sustainment-and-operations--annapolis-junction-md",
     "track": "PM / RMF",
     "score": 73,
@@ -799,7 +658,7 @@
     }
   },
   {
-    "id": 18,
+    "id": 15,
     "key": "gdit--senior-program-manager--washington-dc",
     "track": "PM / RMF",
     "score": 72,
@@ -820,9 +679,9 @@
     "posted": "2026-11-17",
     "postedDate": "2026-11-17",
     "expiresOn": "",
-    "verified": "2026-12-02",
-    "lastVerified": "2026-12-02",
-    "verifiedNote": "Read GDIT Workday detail via tenant CXS 2026-11-18: canApply true, Posted Yesterday (start 2026-11-17), Telecommuting Options: Onsite, Work Location USA DC Washington, travel 10-25%, clearance to possess None and must be able to obtain Top Secret, 10+ years experience, likely salary range $174,250-$235,750. Re-verified on the GDIT Workday posting page 2026-11-23: Apply button live, Posted 6 Days Ago, pipeline requisition, Telecommuting Options: Onsite, body states full-time on-site in Washington, DC, travel 10-25%, likely salary range $174,250-$235,750 unchanged. Re-verified GDIT tenant CXS 2026-11-27: canApply true, start 2026-11-17, Telecommuting Options: Onsite, Work Location USA DC Washington, full-time on-site wording, likely salary range $174,250-$235,750 unchanged. Re-verified GDIT tenant CXS 2026-12-02: canApply true, start 2026-11-17, Telecommuting Options: Onsite, Work Location USA DC Washington, travel 10-25%, likely salary range $174,250-$235,750 unchanged.",
+    "verified": "2026-12-07",
+    "lastVerified": "2026-12-07",
+    "verifiedNote": "Read GDIT Workday detail via tenant CXS 2026-11-18: canApply true, Posted Yesterday (start 2026-11-17), Telecommuting Options: Onsite, Work Location USA DC Washington, travel 10-25%, clearance to possess None and must be able to obtain Top Secret, 10+ years experience, likely salary range $174,250-$235,750. Re-verified on the GDIT Workday posting page 2026-11-23: Apply button live, Posted 6 Days Ago, pipeline requisition, Telecommuting Options: Onsite, body states full-time on-site in Washington, DC, travel 10-25%, likely salary range $174,250-$235,750 unchanged. Re-verified GDIT tenant CXS 2026-11-27: canApply true, start 2026-11-17, Telecommuting Options: Onsite, Work Location USA DC Washington, full-time on-site wording, likely salary range $174,250-$235,750 unchanged. Re-verified GDIT tenant CXS 2026-12-02: canApply true, start 2026-11-17, Telecommuting Options: Onsite, Work Location USA DC Washington, travel 10-25%, likely salary range $174,250-$235,750 unchanged. Re-verified via GDIT Workday tenant CXS 2026-12-07: still open (canApply true), onsite in Washington DC, posted pay range $174,250-$235,750 unchanged.",
     "fit": {
       "leadership": 4,
       "domain": 5,
@@ -846,7 +705,7 @@
     }
   },
   {
-    "id": 19,
+    "id": 16,
     "key": "caci--cyber-lead--washington-dc",
     "track": "PM / RMF",
     "score": 72,
@@ -893,7 +752,7 @@
     }
   },
   {
-    "id": 20,
+    "id": 17,
     "key": "booz-allen--deputy-program-manager--fort-meade-md",
     "track": "PM / RMF",
     "score": 70,
@@ -940,7 +799,7 @@
     }
   },
   {
-    "id": 21,
+    "id": 18,
     "key": "gdit--program-manager-data-center-and-cloud--washington-dc",
     "track": "PM / RMF",
     "score": 70,
@@ -961,9 +820,9 @@
     "posted": "2026-11-17",
     "postedDate": "2026-11-17",
     "expiresOn": "",
-    "verified": "2026-12-02",
-    "lastVerified": "2026-12-02",
-    "verifiedNote": "Read GDIT Workday detail via tenant CXS 2026-11-18: canApply true, Posted Yesterday (start 2026-11-17), Telecommuting Options: Hybrid, Work Location USA DC Washington with additional locations Springfield VA and Newington VA, travel less than 10%, active clearance to possess, 10+ years experience, likely salary range $162,037-$219,227. Re-verified on the GDIT Workday posting page 2026-11-23: Apply button live, Posted 6 Days Ago, pipeline requisition, body states hybrid across National Capital Region locations with at least 3 days/week in office and that it is a contingent posting expected to start in spring 2027, active Top Secret required, likely salary range $162,037-$219,227 unchanged. Re-verified GDIT tenant CXS 2026-11-27: canApply true, start 2026-11-17, Telecommuting Options: Hybrid, Work Location USA DC Washington, likely salary range $162,037-$219,227 unchanged. Re-verified GDIT tenant CXS 2026-12-02: canApply true, start 2026-11-17, Telecommuting Options: Hybrid, Work Location USA DC Washington with Newington VA and Springfield VA, travel less than 10%, likely salary range $162,037-$219,227 unchanged.",
+    "verified": "2026-12-07",
+    "lastVerified": "2026-12-07",
+    "verifiedNote": "Read GDIT Workday detail via tenant CXS 2026-11-18: canApply true, Posted Yesterday (start 2026-11-17), Telecommuting Options: Hybrid, Work Location USA DC Washington with additional locations Springfield VA and Newington VA, travel less than 10%, active clearance to possess, 10+ years experience, likely salary range $162,037-$219,227. Re-verified on the GDIT Workday posting page 2026-11-23: Apply button live, Posted 6 Days Ago, pipeline requisition, body states hybrid across National Capital Region locations with at least 3 days/week in office and that it is a contingent posting expected to start in spring 2027, active Top Secret required, likely salary range $162,037-$219,227 unchanged. Re-verified GDIT tenant CXS 2026-11-27: canApply true, start 2026-11-17, Telecommuting Options: Hybrid, Work Location USA DC Washington, likely salary range $162,037-$219,227 unchanged. Re-verified GDIT tenant CXS 2026-12-02: canApply true, start 2026-11-17, Telecommuting Options: Hybrid, Work Location USA DC Washington with Newington VA and Springfield VA, travel less than 10%, likely salary range $162,037-$219,227 unchanged. Re-verified via GDIT Workday tenant CXS 2026-12-07: still open (canApply true), hybrid across National Capital Region sites (at least 3 days/week in office), active clearance required, posted pay range $162,037-$219,227 unchanged.",
     "fit": {
       "leadership": 4,
       "domain": 4,
@@ -987,7 +846,7 @@
     }
   },
   {
-    "id": 22,
+    "id": 19,
     "key": "leidos--navy-deputy-program-manager-program-execution--suitland-md",
     "track": "PM / RMF",
     "score": 70,
@@ -1008,9 +867,9 @@
     "posted": "2026-11-30",
     "postedDate": "2026-11-30",
     "expiresOn": "",
-    "verified": "2026-12-02",
-    "lastVerified": "2026-12-02",
-    "verifiedNote": "Read the Leidos Workday posting page and tenant CXS 2026-12-02: canApply true, Original Posting November 30, 2026, locations Suitland MD and Washington DC, 'Onsite 4 - 5 days/week' at the National Maritime Intelligence Center in Suitland, current Top Secret with SCI eligibility required, 10+ years (bachelor's) or 8+ (master's), PMP preferred, pay range $131,300.00-$237,350.00.",
+    "verified": "2026-12-07",
+    "lastVerified": "2026-12-07",
+    "verifiedNote": "Read the Leidos Workday posting page and tenant CXS 2026-12-02: canApply true, Original Posting November 30, 2026, locations Suitland MD and Washington DC, 'Onsite 4 - 5 days/week' at the National Maritime Intelligence Center in Suitland, current Top Secret with SCI eligibility required, 10+ years (bachelor's) or 8+ (master's), PMP preferred, pay range $131,300.00-$237,350.00. Re-verified via Leidos Workday tenant CXS 2026-12-07: still open (canApply true), onsite in Suitland MD 4-5 days per week, posted pay range $131,300-$237,350 unchanged.",
     "fit": {
       "leadership": 3,
       "domain": 4,
@@ -1034,7 +893,7 @@
     }
   },
   {
-    "id": 23,
+    "id": 20,
     "key": "gdit--senior-program-manager--sterling-va",
     "track": "PM / RMF",
     "score": 68,
@@ -1081,7 +940,7 @@
     }
   },
   {
-    "id": 24,
+    "id": 21,
     "key": "caci--technical-portfolio-lead-deputy-pm--sterling-va",
     "track": "PM / RMF",
     "score": 67,
@@ -1128,7 +987,7 @@
     }
   },
   {
-    "id": 25,
+    "id": 22,
     "key": "parsons--technical-deputy-program-manager-northern-va-vaxcom--chantilly-va",
     "track": "PM / RMF",
     "score": 66,
@@ -1175,7 +1034,7 @@
     }
   },
   {
-    "id": 26,
+    "id": 23,
     "key": "saic--rmf-lead-specialist--alexandria-va",
     "track": "PM / RMF",
     "score": 66,
@@ -1222,7 +1081,7 @@
     }
   },
   {
-    "id": 27,
+    "id": 24,
     "key": "booz-allen--technical-program-manager--annapolis-junction-md",
     "track": "PM / RMF",
     "score": 66,
@@ -1269,7 +1128,54 @@
     }
   },
   {
-    "id": 28,
+    "id": 25,
+    "key": "gdit--etm-portfolio-execution-manager--arlington-va",
+    "track": "PM / RMF",
+    "score": 66,
+    "title": "ETM Portfolio Execution Manager",
+    "company": "General Dynamics Information Technology",
+    "sector": "Defense",
+    "level": "Senior / Lead",
+    "location": "Arlington, VA (Pentagon)",
+    "workModel": "Onsite - cleared site",
+    "salary": "$153,000-$207,000 (GDIT posted range)",
+    "salaryMin": 153000,
+    "salaryMax": 207000,
+    "roleType": "Program Delivery",
+    "priority": "Stretch",
+    "clearance": "Active Required",
+    "url": "https://gdit.wd5.myworkdayjobs.com/External_Career_Site/job/USA-VA-Arlington/ETM-Portfolio-Execution-Manager_RQ233279",
+    "notes": "Portfolio execution manager on the Joint Service Provider enterprise transport network program at the Pentagon - manages a project portfolio alongside the Senior Portfolio Manager, supervises project managers and owns scope, schedule and budget - a clear step down in managed scope from a division lead - PMP required, which you hold - onsite in Arlington VA with 10-25% travel",
+    "posted": "2026-12-05",
+    "postedDate": "2026-12-05",
+    "expiresOn": "",
+    "verified": "2026-12-07",
+    "lastVerified": "2026-12-07",
+    "verifiedNote": "Read the GDIT Workday posting via tenant CXS 2026-12-07: canApply true, start date 2026-12-05, Telecommuting Options: Onsite, work location USA VA Arlington, program at the Pentagon, travel 10-25%, active Secret required to start with TS preferred, PMP required, 5+ years experience, likely salary range $153,000-$207,000; duties include managing the projects portfolio with the Senior Portfolio Manager, hiring project staff and supervising project managers.",
+    "fit": {
+      "leadership": 3,
+      "domain": 3,
+      "remote": 3,
+      "comp": 3,
+      "industry": 4
+    },
+    "fitNotes": {
+      "leadership": "Supervises project managers and manages a project portfolio alongside a Senior Portfolio Manager - below division-lead scope.",
+      "domain": "Network transport modernization portfolio - program execution overlaps your background, with less cyber risk content.",
+      "remote": "Posting states Telecommuting Options: Onsite, work location Arlington VA at the Pentagon, travel 10-25%.",
+      "comp": "Posted range $153,000-$207,000; the maximum clears the track floor and the minimum sits below it.",
+      "industry": "DoD enterprise IT program at a large integrator."
+    },
+    "intel": {
+      "size": "Not determined",
+      "hq": "Falls Church, VA",
+      "remotePolicy": "Onsite per posting",
+      "news": "Not determined",
+      "levelHistory": "Not determined"
+    }
+  },
+  {
+    "id": 26,
     "key": "gdit--information-system-security-officer-isso-cyber-lead--falls-church-va",
     "track": "PM / RMF",
     "score": 65,
@@ -1316,7 +1222,7 @@
     }
   },
   {
-    "id": 29,
+    "id": 27,
     "key": "booz-allen--information-systems-security-officer-senior--washington-dc",
     "track": "PM / RMF",
     "score": 65,
