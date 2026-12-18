@@ -60,12 +60,14 @@ jobs:
 
           body = (
               "Hi Tiffany,\n\n"
-              "Your job search dashboard was refreshed this morning. Every role below was\n"
-              "checked against its live posting in this refresh - 100 percent remote and Maryland-eligible,\n"
-              "with pay verified against the track floor.\n\n"
+              "Your job search dashboard was refreshed. Every role below was checked against its\n"
+              "live posting within the last 3 days. The list includes remote roles and cleared onsite\n"
+              "or limited-telework roles in the Maryland, Virginia and DC area; each card shows its\n"
+              "work model. Posted pay was checked against the track floor. Where no pay is\n"
+              "published, the figure is marked as an estimate.\n\n"
               "TODAY'S SUMMARY\n"
               f"- Total verified roles: {len(jobs)}\n\n"
-              f"EXECUTIVE TRACK - Senior Director / VP and above, $225K+ floor: {len(execs)}\n"
+              f"EXECUTIVE TRACK - Director and above, $225K+ floor: {len(execs)}\n"
               f"- High fit {bucket(execs,'High')} | Medium {bucket(execs,'Medium')} | Stretch {bucket(execs,'Stretch')}\n\n"
               f"PM / RMF TRACK - Senior / Lead and above, $175K+ floor: {len(pms)}\n"
               f"- High fit {bucket(pms,'High')} | Medium {bucket(pms,'Medium')} | Stretch {bucket(pms,'Stretch')}\n"
