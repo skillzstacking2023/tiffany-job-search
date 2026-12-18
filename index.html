@@ -4,8 +4,10 @@
 <meta name="robots" content="noindex, nofollow, noarchive, nosnippet">
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Tiffany T. Taylor - IT Leadership and PM / RMF Job Search Dashboard</title>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
+<title>IT Leadership and PM / RMF Job Search Dashboard</title>
+<meta http-equiv="Content-Security-Policy" content="script-src 'self' 'unsafe-inline' https://cdnjs.cloudflare.com; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js" integrity="sha384-bs/nf9FbdNouRbMiFcrcZfLXYPKiPaGVGplVbv7dLGECccEXDW+S3zjqSKR5ZEaD" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
 :root{
@@ -441,8 +443,8 @@ document.documentElement.setAttribute("data-theme",t);})();
 <div class="wrap">
 <div class="header-top">
 <div>
-<h1>Tiffany T. Taylor</h1>
-<div class="creds">CISSP - PMP - MS Computer Systems Management - Active clearance (details on request)</div>
+<h1>IT Leadership Job Search</h1>
+<div class="creds">Executive and PM / RMF roles - Maryland, DC area and remote</div>
 </div>
 <div class="hbtns"><button class="theme-btn" id="wnbtn" type="button" onclick="renderWhatsNew(true)">What&#39;s new</button>
 <button class="theme-btn" id="theme-btn" type="button" onclick="toggleTheme()" aria-pressed="false">Light Mode</button></div>
@@ -654,7 +656,7 @@ document.documentElement.setAttribute("data-theme",t);})();
 </div>
 </dialog>
 
-<footer>Refreshed on a regular schedule. Built for Tiffany T. Taylor. Scores reflect fit to your profile: remote or cleared-site roles, Director-to-VP executive roles and senior PM / RMF roles, with compensation at or above the track floor. Every role here was opened and read against its live posting for work model, level and published salary - roles that failed were removed rather than downgraded. Where a salary is an estimate rather than a published band, the card says so. Pipeline stages and notes are saved in this browser only.</footer>
+<footer>Refreshed on a regular schedule. Scores reflect fit to your profile: remote or cleared-site roles, Director-to-VP executive roles and senior PM / RMF roles, with compensation at or above the track floor. Every role here was opened and read against its live posting for work model, level and published salary - roles that failed were removed rather than downgraded. Where a salary is an estimate rather than a published band, the card says so. Pipeline stages and notes are saved in this browser only.</footer>
 
 <script>
 var JOBS=[];
@@ -1161,7 +1163,7 @@ var txt=pipeText(true);
 if(navigator.clipboard&&navigator.clipboard.writeText){
 navigator.clipboard.writeText(txt).then(function(){actMsg("Copied "+L.length+" role"+(L.length===1?"":"s")+" to clipboard");},function(){fallbackCopy(txt);});
 }else{fallbackCopy(txt);}}
-function csvEsc(s){return '"'+String(s==null?"":s).replace(/"/g,'""')+'"';}
+function csvEsc(s){s=String(s==null?"":s);if(/^[\s]*[=+\-@]/.test(s)||/^[\t\r]/.test(s))s="'"+s;return '"'+s.replace(/"/g,'""')+'"';}
 function dl(text,name,mime){
 var b=new Blob([text],{type:mime});var a=document.createElement("a");
 a.href=URL.createObjectURL(b);a.download=name;document.body.appendChild(a);a.click();
