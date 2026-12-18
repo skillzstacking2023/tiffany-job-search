@@ -1,2 +1,3 @@
-# tiffany-job-search
-Tiffany T. Taylor - Executive IT Job Search Dashboard
+# Job search dashboard
+
+Static dashboard, refreshed on a schedule.
