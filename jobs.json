@@ -1,53 +1,6 @@
 [
  {
   "id": 1,
-  "key": "caci--portfolio-manager-executive-director--hanover-md",
-  "track": "Executive",
-  "score": 95,
-  "title": "Portfolio Manager (Executive Director)",
-  "company": "CACI",
-  "sector": "Defense",
-  "level": "Executive Director",
-  "location": "Hanover, MD",
-  "workModel": "Onsite - cleared site",
-  "salary": "$193,400-$425,600 (CACI posted range)",
-  "salaryMin": 193400,
-  "salaryMax": 425600,
-  "roleType": "IT Leadership",
-  "priority": "High",
-  "clearance": "Active Required",
-  "url": "https://caci.wd1.myworkdayjobs.com/External/job/Hanover-MD-US/Portfolio-Manager--Executive-Director-_336053",
-  "notes": "Executive Director running a $120M+ NSA portfolio, reporting to the VP of IC Enterprise Services - owns the annual financial plan, program performance reviews, growth, capture and employee engagement - asks for P&L ownership of a large government contract portfolio and hands-on capture, both core to your profile - expects documented annual growth of 10% or more, so have those numbers ready - Hanover is a short commute from Ellicott City - onsite, local travel up to 10% - your active clearance is a differentiator",
-  "posted": "2026-12-14",
-  "postedDate": "2026-12-14",
-  "expiresOn": "",
-  "verified": "2026-12-21",
-  "lastVerified": "2026-12-21",
-  "verifiedNote": "Read the CACI Workday posting via tenant CXS 2026-12-16: canApply true, start date 2026-12-14, Hanover MD, remoteType Onsite, local travel up to 10%, active clearance required to start, 15+ years, P&L responsibility for a large portfolio of government contracts required, posted range $193,400-$425,600. Re-verified 2026-12-21: CACI Workday CXS canApply true; location and posted range unchanged.",
-  "fit": {
-   "leadership": 5,
-   "domain": 4,
-   "remote": 3,
-   "comp": 5,
-   "industry": 5
-  },
-  "fitNotes": {
-   "leadership": "Full portfolio P&L and growth leadership reporting to a VP - a direct match for division-level leadership.",
-   "domain": "Program performance oversight, financial planning and capture across mission technology programs - strong overlap, lighter on cyber risk specifically.",
-   "remote": "Requisition is marked Onsite in Hanover, MD with local travel up to 10%.",
-   "comp": "Posted range $193,400-$425,600; the maximum is well above the track floor, though the range is wide.",
-   "industry": "Intelligence Community portfolio at a large integrator."
-  },
-  "intel": {
-   "size": "Not determined",
-   "hq": "Reston, VA",
-   "remotePolicy": "Onsite per posting",
-   "news": "Not determined",
-   "levelHistory": "Not determined"
-  }
- },
- {
-  "id": 2,
   "key": "delinea--director-governance-and-risk--remote-us",
   "track": "Executive",
   "score": 88,
@@ -68,9 +21,9 @@
   "posted": "2026-12-16",
   "postedDate": "2026-12-16",
   "expiresOn": "",
-  "verified": "2026-12-23",
-  "lastVerified": "2026-12-23",
-  "verifiedNote": "Read the posting on the Delinea Ashby board 2026-12-18: listed, U.S. Remote, role described as based in the US and fully remote, published 2026-12-16, range $187,440-$234,300, reports to the Deputy CISO, leads a team of GRC analysts. Re-verified 2026-12-21: still listed on the Ashby board index (delinea) with the same title and location. Re-verified 2026-12-23: on the live Ashby board; Remote; body says fully remote; $187,440-$234,300.",
+  "verified": "2026-12-25",
+  "lastVerified": "2026-12-25",
+  "verifiedNote": "Read the posting on the Delinea Ashby board 2026-12-18: listed, U.S. Remote, role described as based in the US and fully remote, published 2026-12-16, range $187,440-$234,300, reports to the Deputy CISO, leads a team of GRC analysts. Re-verified 2026-12-21: still listed on the Ashby board index (delinea) with the same title and location. Re-verified 2026-12-23: on the live Ashby board; Remote; body says fully remote; $187,440-$234,300. Re-verified 2026-12-25: on the live Ashby board; Remote; body says fully remote in the US; $187,440-$234,300.",
   "fit": {
    "leadership": 4,
    "domain": 5,
@@ -94,7 +47,7 @@
   }
  },
  {
-  "id": 3,
+  "id": 2,
   "key": "second-front-systems--head-of-grc-and-information-technology--remote-us",
   "track": "Executive",
   "score": 86,
@@ -115,9 +68,9 @@
   "posted": "2026-12-04",
   "postedDate": "2026-12-04",
   "expiresOn": "",
-  "verified": "2026-12-23",
-  "lastVerified": "2026-12-23",
-  "verifiedNote": "Read the Ashby job-board API for Second Front Systems 2026-12-09: Head of GRC and Information Technology listed, published 2026-12-04, workplaceType Remote, isRemote true, address Washington DC, full time, base salary $215,000-$260,000 stated in the description, 12+ years in security/GRC/IT leadership with 5+ years leading teams required, U.S. citizenship required. Re-verified 2026-12-18: listed on the Ashby board index; Remote; published 2026-12-04; base $215,000-$260,000. Re-verified 2026-12-21: still listed on the Ashby board index (Second-Front-Systems) with the same title and location. Re-verified 2026-12-23: on the live Ashby board; Remote; $215,000-$260,000.",
+  "verified": "2026-12-25",
+  "lastVerified": "2026-12-25",
+  "verifiedNote": "Read the Ashby job-board API for Second Front Systems 2026-12-09: Head of GRC and Information Technology listed, published 2026-12-04, workplaceType Remote, isRemote true, address Washington DC, full time, base salary $215,000-$260,000 stated in the description, 12+ years in security/GRC/IT leadership with 5+ years leading teams required, U.S. citizenship required. Re-verified 2026-12-18: listed on the Ashby board index; Remote; published 2026-12-04; base $215,000-$260,000. Re-verified 2026-12-21: still listed on the Ashby board index (Second-Front-Systems) with the same title and location. Re-verified 2026-12-23: on the live Ashby board; Remote; $215,000-$260,000. Re-verified 2026-12-25: on the live Ashby board; Remote; $215K-$260K.",
   "fit": {
    "leadership": 4,
    "domain": 5,
@@ -141,7 +94,7 @@
   }
  },
  {
-  "id": 4,
+  "id": 3,
   "key": "northrop-grumman--program-director--annapolis-junction-md",
   "track": "Executive",
   "score": 84,
@@ -188,7 +141,7 @@
   }
  },
  {
-  "id": 5,
+  "id": 4,
   "key": "gdit--vice-president-defense-agencies-business-area--falls-church-va",
   "track": "Executive",
   "score": 83,
@@ -235,7 +188,7 @@
   }
  },
  {
-  "id": 6,
+  "id": 5,
   "key": "leidos--vice-president-division-manager-homeland-security--reston-va",
   "track": "Executive",
   "score": 80,
@@ -256,9 +209,9 @@
   "posted": "2026-12-11",
   "postedDate": "2026-12-11",
   "expiresOn": "",
-  "verified": "2026-12-21",
-  "lastVerified": "2026-12-21",
-  "verifiedNote": "Read the Leidos Workday posting via tenant CXS 2026-12-16: canApply true, start date 2026-12-11, location Reston VA, active clearance required, 15+ years progressive leadership including P&L of comparable scale (ideally $300M+ revenue), posted range $230,500-$371,250. The posting does not state a work model. Re-verified 2026-12-21: Leidos Workday CXS canApply true; location and posted range unchanged.",
+  "verified": "2026-12-25",
+  "lastVerified": "2026-12-25",
+  "verifiedNote": "Read the Leidos Workday posting via tenant CXS 2026-12-16: canApply true, start date 2026-12-11, location Reston VA, active clearance required, 15+ years progressive leadership including P&L of comparable scale (ideally $300M+ revenue), posted range $230,500-$371,250. The posting does not state a work model. Re-verified 2026-12-21: Leidos Workday CXS canApply true; location and posted range unchanged. Re-verified 2026-12-25: Leidos Workday CXS canApply true; original posting December 11, 2026; $230,500-$371,250.",
   "fit": {
    "leadership": 5,
    "domain": 4,
@@ -282,77 +235,30 @@
   }
  },
  {
-  "id": 7,
-  "key": "gdit--vp-enterprise-capture--herndon-va",
+  "id": 6,
+  "key": "northrop-grumman--program-director-restricted-production--baltimore-md",
   "track": "Executive",
-  "score": 72,
-  "title": "VP, Enterprise Capture",
-  "company": "General Dynamics Information Technology",
+  "score": 78,
+  "title": "Program Director",
+  "company": "Northrop Grumman",
   "sector": "Defense",
-  "level": "VP",
-  "location": "Herndon, VA",
-  "workModel": "Cleared site - limited telework",
-  "salary": "$259,250-$350,750 (GDIT posted range)",
-  "salaryMin": 259250,
-  "salaryMax": 350750,
-  "roleType": "Growth / Capture",
-  "priority": "Stretch",
-  "clearance": "Active Required",
-  "url": "https://gdit.wd5.myworkdayjobs.com/External_Career_Site/job/USA-VA-Herndon/VP--Enterprise-Capture_RQ232227-2",
-  "notes": "VP leading capture of large enterprise-level new and recompete opportunities for the Intelligence and Homeland Security division - leads matrixed capture teams, standardizes the capture process and manages a growth-operations team, reporting to the division VP of Growth - your opportunity-owner, Salesforce, color-team and capture-to-execution experience maps directly, but the posting asks for 15 years of capture-specific experience, so a full-time capture VP seat is a stretch from delivery-side BD - hybrid in Herndon VA - your active clearance is a differentiator",
-  "posted": "2026-11-30",
-  "postedDate": "2026-11-30",
-  "expiresOn": "",
-  "verified": "2026-12-21",
-  "lastVerified": "2026-12-21",
-  "verifiedNote": "Read GDIT Workday posting via tenant CXS and the posting page 2026-12-02: canApply true, start date 2026-11-30, job family Executives, Telecommuting Options: Hybrid, Work Location USA VA Herndon, travel less than 10%, a current clearance must be held, 15+ years of IC or defense experience including capture, likely salary range $259,250-$350,750. Re-verified via GDIT Workday tenant CXS 2026-12-07: still open (canApply true), Herndon VA location, onsite/hybrid wording and posted pay range $259,250-$350,750 unchanged. Re-verified via GDIT Workday tenant CXS 2026-12-11: still open (canApply true), body 'Location: Onsite at GDIT's Herndon, VA location', Telecommuting Options Hybrid, a current clearance must be held, posted range $259,250-$350,750 unchanged. Re-verified 2026-12-16: Workday CXS canApply true; body says onsite at the GDIT Herndon, VA location, Telecommuting Options Hybrid; current clearance required; range $259,250-$350,750 unchanged. Re-verified 2026-12-21: GDIT Workday CXS canApply true; location and posted range unchanged.",
-  "fit": {
-   "leadership": 5,
-   "domain": 3,
-   "remote": 3,
-   "comp": 5,
-   "industry": 4
-  },
-  "fitNotes": {
-   "leadership": "VP leading matrixed capture teams and a growth-operations team for a division.",
-   "domain": "Capture strategy, pipeline health, win strategy and proposals - overlaps your opportunity-owner, Salesforce and color-team review work, but this is a full-time capture role rather than cyber risk delivery.",
-   "remote": "Posting states Telecommuting Options: Hybrid, Work Location USA VA Herndon, travel less than 10%. Cleared role in the DC-area commute.",
-   "comp": "Posted range $259,250-$350,750; the full band clears the track floor.",
-   "industry": "Intelligence and Homeland Security division of a large defense integrator."
-  },
-  "intel": {
-   "size": "Not determined",
-   "hq": "Falls Church, VA",
-   "remotePolicy": "Hybrid per posting",
-   "news": "Not determined",
-   "levelHistory": "Not determined"
-  }
- },
- {
-  "id": 8,
-  "key": "gdit--vice-president-nis-growth--herndon-va",
-  "track": "Executive",
-  "score": 72,
-  "title": "Vice President, NIS Growth",
-  "company": "General Dynamics Information Technology",
-  "sector": "Defense",
-  "level": "VP",
-  "location": "Herndon, VA",
+  "level": "Director",
+  "location": "Baltimore, MD",
   "workModel": "Onsite - cleared site",
-  "salary": "$246,500-$333,500 (GDIT posted range)",
-  "salaryMin": 246500,
-  "salaryMax": 333500,
-  "roleType": "Growth / Capture",
-  "priority": "Stretch",
+  "salary": "$221,500-$332,500 (posted range)",
+  "salaryMin": 221500,
+  "salaryMax": 332500,
+  "roleType": "Program Management",
+  "priority": "Medium",
   "clearance": "Active Required",
-  "url": "https://gdit.wd5.myworkdayjobs.com/External_Career_Site/job/USA-VA-Herndon/Vice-President--NIS-Growth_RQ232226-2",
-  "notes": "Executive leading the National Intelligence Sector growth team (9 direct reports) - growth strategy, pipeline, capture and new business across Intelligence Community accounts - your capture-to-execution and opportunity-owner experience maps well, but a pure growth VP seat is a step up from delivery-side BD - onsite in Herndon VA with local travel - your active clearance is a differentiator",
-  "posted": "2026-11-24",
-  "postedDate": "2026-11-24",
+  "url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Maryland-Baltimore/Program-Director_R10265261",
+  "notes": "Program Director with P&L for $80M+ a year in restricted production and sustainment programs - leads program and project managers, contract negotiations, capture and customer reviews - your P&L, proposal and capture leadership match the basic qualifications directly - the gap is the product: airborne sensor hardware in production rather than cyber or IT services - full-time onsite in Baltimore with travel up to 25% - your active clearance is a differentiator",
+  "posted": "2026-12-23",
+  "postedDate": "2026-12-23",
   "expiresOn": "",
-  "verified": "2026-12-23",
-  "lastVerified": "2026-12-23",
-  "verifiedNote": "Read GDIT Workday posting via tenant CXS 2026-11-30: canApply true, start date 2026-11-24, job family Executives, body states 'Onsite at our Herndon, VA location' with local travel (Telecommuting Options field reads Hybrid), travel under 10%, an active clearance must currently be held, posted range $246,500-$333,500, 15+ years experience, reports to the VP Growth for the Intelligence and Homeland Security Division with 9 direct reports. Re-verified via GDIT Workday tenant CXS 2026-12-04: still open (canApply true), location and posted pay range unchanged. Re-verified via GDIT Workday tenant CXS 2026-12-09: still open (canApply true), location and posted pay range unchanged. The tenant now shows a 2026-12-02 start date on its postings; the original posted date is kept. Re-verified 2026-12-18: GDIT Workday canApply true; range $246,500-$333,500; Herndon, VA; body says onsite in Herndon while the telecommuting field says Hybrid. Re-verified 2026-12-23: GDIT Workday CXS canApply true; location and posted range unchanged. The original posted date is kept.",
+  "verified": "2026-12-25",
+  "lastVerified": "2026-12-25",
+  "verifiedNote": "Read the Northrop Grumman Workday posting via tenant CXS 2026-12-25: canApply true, start date 2026-12-23, full-time onsite in Baltimore MD, 10+ years of program management, P&L plus proposal and capture leadership required, active clearance and ability to obtain special access required, travel up to 25%, posted range $221,500-$332,500.",
   "fit": {
    "leadership": 5,
    "domain": 3,
@@ -361,22 +267,22 @@
    "industry": 4
   },
   "fitNotes": {
-   "leadership": "VP leading a business development and capture team of 9 direct reports for a sector.",
-   "domain": "Growth strategy, pipeline and capture lifecycle - overlaps your opportunity-owner and capture-to-execution work, but this is a full-time growth role rather than cyber risk delivery.",
-   "remote": "Body states 'Onsite at our Herndon, VA location' with local travel to customer and industry locations; Telecommuting Options field reads Hybrid. Cleared-site role in the DC-area commute.",
-   "comp": "Posted range $246,500-$333,500; the full band clears the track floor.",
-   "industry": "Intelligence Community sector of a large defense integrator."
+   "leadership": "Portfolio P&L above $80M in annual sales, leading program and project managers.",
+   "domain": "Program execution, capture and contract work overlap; sensor hardware production is the gap.",
+   "remote": "Posting says the role is located full-time onsite in Baltimore, MD.",
+   "comp": "Posted range $221,500-$332,500; the maximum is well above the track floor.",
+   "industry": "Defense programs at a large prime, hardware rather than services."
   },
   "intel": {
    "size": "Not determined",
    "hq": "Falls Church, VA",
-   "remotePolicy": "Posting states onsite in Herndon VA",
+   "remotePolicy": "Full-time onsite per posting",
    "news": "Not determined",
    "levelHistory": "Not determined"
   }
  },
  {
-  "id": 9,
+  "id": 7,
   "key": "parsons--business-development-director-threat-reduction--remote-us",
   "track": "Executive",
   "score": 72,
@@ -397,9 +303,9 @@
   "posted": "2026-12-14",
   "postedDate": "2026-12-14",
   "expiresOn": "",
-  "verified": "2026-12-21",
-  "lastVerified": "2026-12-21",
-  "verifiedNote": "Read the Parsons Workday posting via tenant CXS 2026-12-16: canApply true, start date 2026-12-14, location US - Remote (Any Location), remoteType Remote, travel up to 30%, active clearance required to start, 12+ years in business development, capture or program leadership, posted range $157,500-$283,500. Re-verified 2026-12-21: Parsons Workday CXS canApply true; location and posted range unchanged.",
+  "verified": "2026-12-25",
+  "lastVerified": "2026-12-25",
+  "verifiedNote": "Read the Parsons Workday posting via tenant CXS 2026-12-16: canApply true, start date 2026-12-14, location US - Remote (Any Location), remoteType Remote, travel up to 30%, active clearance required to start, 12+ years in business development, capture or program leadership, posted range $157,500-$283,500. Re-verified 2026-12-21: Parsons Workday CXS canApply true; location and posted range unchanged. Re-verified 2026-12-25: Parsons Workday CXS canApply true; Remote; $157,500-$283,500.",
   "fit": {
    "leadership": 3,
    "domain": 3,
@@ -423,7 +329,7 @@
   }
  },
  {
-  "id": 10,
+  "id": 8,
   "key": "tanium--vp-security-services--remote-us",
   "track": "Executive",
   "score": 68,
@@ -444,9 +350,9 @@
   "posted": "2026-12-15",
   "postedDate": "2026-12-15",
   "expiresOn": "",
-  "verified": "2026-12-23",
-  "lastVerified": "2026-12-23",
-  "verifiedNote": "Read the Tanium Greenhouse board posting 2026-12-16: listed on the live board index, first published 2026-12-15, location Remote, US, 15+ years in cybersecurity, security operations and security technology company experience asked for, clearance preferred, annual base salary range $371,000-$569,000 plus equity. Re-verified 2026-12-18: on the Greenhouse board index; Remote, US; first published 2026-12-15; base $371,000-$569,000. Re-verified 2026-12-21: still listed on the Greenhouse board index (tanium) with the same title and location. Re-verified 2026-12-23: on the live Greenhouse board; Remote, US; $371,000-$569,000.",
+  "verified": "2026-12-25",
+  "lastVerified": "2026-12-25",
+  "verifiedNote": "Read the Tanium Greenhouse board posting 2026-12-16: listed on the live board index, first published 2026-12-15, location Remote, US, 15+ years in cybersecurity, security operations and security technology company experience asked for, clearance preferred, annual base salary range $371,000-$569,000 plus equity. Re-verified 2026-12-18: on the Greenhouse board index; Remote, US; first published 2026-12-15; base $371,000-$569,000. Re-verified 2026-12-21: still listed on the Greenhouse board index (tanium) with the same title and location. Re-verified 2026-12-23: on the live Greenhouse board; Remote, US; $371,000-$569,000. Re-verified 2026-12-25: on the live Greenhouse board; Remote, US; $371,000-$569,000.",
   "fit": {
    "leadership": 5,
    "domain": 3,
@@ -470,8 +376,8 @@
   }
  },
  {
-  "verified": "2026-12-21",
-  "lastVerified": "2026-12-21",
+  "verified": "2026-12-25",
+  "lastVerified": "2026-12-25",
   "expiresOn": "",
   "key": "saic--director-of-capture-management-army-navy--remote",
   "track": "Executive",
@@ -491,7 +397,7 @@
   "url": "https://jobs.saic.com/jobs/18564215",
   "notes": "Capture director for new and recompete Army and Navy pursuits - your capture-to-execution and opportunity-owner work transfers, though Army and Navy markets may be new territory - remote with travel to target locations such as Reston VA - only the upper part of the target range clears the track floor",
   "posted": "2026-12-11",
-  "verifiedNote": "Read the jobs.saic.com posting 2026-12-21: page live with Apply Now, date posted 2026-12-11, location Reston VA, remote with proximity or ability to travel to targeted locations (Reston VA and others), a clearance is required, target salary range $200,001-$240,000.",
+  "verifiedNote": "Read the jobs.saic.com posting 2026-12-21: page live with Apply Now, date posted 2026-12-11, location Reston VA, remote with proximity or ability to travel to targeted locations (Reston VA and others), a clearance is required, target salary range $200,001-$240,000. Re-verified 2026-12-25: jobs.saic.com page live with Apply Now; posted Dec 11, 2026; body says remote with proximity or ability to travel to targeted locations, while the page header tags it Hybrid; $200,001-$240,000.",
   "fit": {
    "leadership": 4,
    "domain": 3,
@@ -514,10 +420,10 @@
    "levelHistory": "Not determined"
   },
   "postedDate": "2026-12-11",
-  "id": 11
+  "id": 9
  },
  {
-  "id": 12,
+  "id": 10,
   "key": "rubrik--vice-president-professional-services--remote-us",
   "track": "Executive",
   "score": 67,
@@ -538,9 +444,9 @@
   "posted": "2026-12-08",
   "postedDate": "2026-12-08",
   "expiresOn": "",
-  "verified": "2026-12-23",
-  "lastVerified": "2026-12-23",
-  "verifiedNote": "Read the Rubrik posting via the Greenhouse board API 2026-12-23: listed, first published 2026-12-08, body says Location: Remote, USA, travel as required, 15+ years of professional services leadership including VP level, base range $206,200-$289,200 for DC metro and $200,400-$280,800 for other US and remote.",
+  "verified": "2026-12-25",
+  "lastVerified": "2026-12-25",
+  "verifiedNote": "Read the Rubrik posting via the Greenhouse board API 2026-12-23: listed, first published 2026-12-08, body says Location: Remote, USA, travel as required, 15+ years of professional services leadership including VP level, base range $206,200-$289,200 for DC metro and $200,400-$280,800 for other US and remote. Re-verified 2026-12-25: on the live Greenhouse board; USA - Remote; DC Metro range $206,200-$289,200.",
   "fit": {
    "leadership": 5,
    "domain": 3,
@@ -564,7 +470,7 @@
   }
  },
  {
-  "id": 13,
+  "id": 11,
   "key": "replit--vp-federal-strategy-and-partnership--remote-us",
   "track": "Executive",
   "score": 66,
@@ -585,9 +491,9 @@
   "posted": "2026-12-07",
   "postedDate": "2026-12-07",
   "expiresOn": "",
-  "verified": "2026-12-23",
-  "lastVerified": "2026-12-23",
-  "verifiedNote": "Read the posting on the Replit Ashby board 2026-12-18: listed, workplace type Remote, published 2026-12-07, range $320K-$380K plus equity, 15+ years of senior federal experience and an active clearance required. Re-verified 2026-12-21: still listed on the Ashby board index (replit) with the same title and location. Re-verified 2026-12-23: on the live Ashby board; Remote; $320K-$380K.",
+  "verified": "2026-12-25",
+  "lastVerified": "2026-12-25",
+  "verifiedNote": "Read the posting on the Replit Ashby board 2026-12-18: listed, workplace type Remote, published 2026-12-07, range $320K-$380K plus equity, 15+ years of senior federal experience and an active clearance required. Re-verified 2026-12-21: still listed on the Ashby board index (replit) with the same title and location. Re-verified 2026-12-23: on the live Ashby board; Remote; $320K-$380K. Re-verified 2026-12-25: on the live Ashby board; Remote; $320K-$380K.",
   "fit": {
    "leadership": 4,
    "domain": 2,
@@ -611,55 +517,8 @@
   }
  },
  {
-  "id": 14,
-  "key": "caci--director-business-development-space--reston-va-333018",
-  "track": "Executive",
-  "score": 65,
-  "title": "Director, Business Development-Space",
-  "company": "CACI",
-  "sector": "Defense",
-  "level": "Director",
-  "location": "Reston, VA",
-  "workModel": "Onsite - cleared site",
-  "salary": "$158,000-$347,600 (posted range)",
-  "salaryMin": 158000,
-  "salaryMax": 347600,
-  "roleType": "Growth / Capture",
-  "priority": "Stretch",
-  "clearance": "Active Required",
-  "url": "https://caci.wd1.myworkdayjobs.com/External/job/Reston-VA-US/Director--Business-Development-Space_333018",
-  "notes": "Senior BD director driving growth for the Sensemaking division of the Space line of business - your capture-to-execution and opportunity-owner experience transfers, but the space market is new territory for you - onsite in Reston VA with up to 25% local travel - your active clearance is a differentiator",
-  "posted": "2026-11-24",
-  "postedDate": "2026-11-24",
-  "expiresOn": "",
-  "verified": "2026-12-21",
-  "lastVerified": "2026-12-21",
-  "verifiedNote": "Read CACI Workday detail via tenant CXS 2026-12-07: canApply true, start date 2026-11-24, remoteType Onsite, location Reston VA, travel up to 25% local, clearance required to start, posted range $158,000-$347,600. Body describes leading BD for a space portfolio division. Re-verified via CACI Workday tenant CXS 2026-12-11: still open (canApply true), remoteType Onsite, Reston VA, travel up to 25% local, clearance required to start, posted range $158,000-$347,600 unchanged. Re-verified 2026-12-16: Workday CXS canApply true; start date 2026-11-24; remoteType Onsite, Reston VA; local travel up to 25%; range $158,000-$347,600 unchanged. Re-verified 2026-12-21: CACI Workday CXS canApply true; location and posted range unchanged.",
-  "fit": {
-   "leadership": 4,
-   "domain": 2,
-   "remote": 3,
-   "comp": 4,
-   "industry": 3
-  },
-  "fitNotes": {
-   "leadership": "Director-level business development owner for a division of a line of business.",
-   "domain": "Space-market BD - your capture process skills transfer but the market is new to you.",
-   "remote": "Requisition is marked Onsite (remoteType Onsite) in Reston, VA with up to 25% local travel.",
-   "comp": "Posted range $158,000-$347,600; the maximum clears the track floor.",
-   "industry": "Space business of a defense integrator."
-  },
-  "intel": {
-   "size": "Not determined",
-   "hq": "Reston, VA",
-   "remotePolicy": "Onsite per posting",
-   "news": "Not determined",
-   "levelHistory": "Not determined"
-  }
- },
- {
-  "verified": "2026-12-21",
-  "lastVerified": "2026-12-21",
+  "verified": "2026-12-25",
+  "lastVerified": "2026-12-25",
   "expiresOn": "",
   "key": "gdit--sr-solutions-director-intelligence-homeland-security--herndon-va",
   "track": "Executive",
@@ -679,7 +538,7 @@
   "url": "https://gdit.wd5.myworkdayjobs.com/External_Career_Site/job/USA-VA-Herndon/Sr-Solutions-Director---Intelligence---Homeland-Security_RQ234164-1",
   "notes": "Director-level solutions architect for the Intelligence market - shapes proposal solutions from RFI and RFP requirements, presents to customers and manages a small to medium team of solution architects - your proposal review and customer experience fit, but the role is architecture-heavy and expects hands-on solution design - hybrid between the Herndon facility and home with 10-25% travel - your active clearance is a differentiator",
   "posted": "2026-12-18",
-  "verifiedNote": "Read GDIT Workday detail via tenant CXS 2026-12-21: canApply true, start date 2026-12-18, location Herndon VA, work conditions hybrid between the GDIT Herndon facility and home office, travel 10-25%, an active clearance must be held, posted range $252,187-$341,195.",
+  "verifiedNote": "Read GDIT Workday detail via tenant CXS 2026-12-21: canApply true, start date 2026-12-18, location Herndon VA, work conditions hybrid between the GDIT Herndon facility and home office, travel 10-25%, an active clearance must be held, posted range $252,187-$341,195. Re-verified 2026-12-25: GDIT Workday CXS canApply true; hybrid between Herndon and home office; $252,187-$341,195.",
   "fit": {
    "leadership": 4,
    "domain": 2,
@@ -702,10 +561,104 @@
    "levelHistory": "Not determined"
   },
   "postedDate": "2026-12-18",
-  "id": 15
+  "id": 12
  },
  {
-  "id": 16,
+  "id": 13,
+  "key": "northrop-grumman--senior-programs-director-space-mission-systems--linthicum-md",
+  "track": "Executive",
+  "score": 65,
+  "title": "Senior Programs Director - Space Mission Systems",
+  "company": "Northrop Grumman",
+  "sector": "Defense",
+  "level": "Senior Director",
+  "location": "Linthicum, MD",
+  "workModel": "Onsite - cleared site",
+  "salary": "$263,000-$394,500 (posted range)",
+  "salaryMin": 263000,
+  "salaryMax": 394500,
+  "roleType": "Program Management",
+  "priority": "Stretch",
+  "clearance": "Active Required",
+  "url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Maryland-Linthicum/Senior-Programs-Director---Space-Mission-Systems_R10264366",
+  "notes": "Builds and leads a new team growing the space payload business, with P&L for strategy, growth and execution, reporting to a division vice president - your P&L, capture and team leadership fit - the gap is a stated basic qualification: experience leading space-domain programs or portfolios, so apply only if you can show it - a short commute at Linthicum - the posting says it cannot be remote - travel up to 25% - your active clearance is a differentiator",
+  "posted": "2026-12-22",
+  "postedDate": "2026-12-22",
+  "expiresOn": "",
+  "verified": "2026-12-25",
+  "lastVerified": "2026-12-25",
+  "verifiedNote": "Read the Northrop Grumman Workday posting via tenant CXS 2026-12-25: canApply true, start date 2026-12-22, listed in Linthicum MD, body says Baltimore, Rolling Meadows or another facility and cannot be remote, space-domain program leadership and P&L required, active clearance required, posted range $263,000-$394,500.",
+  "fit": {
+   "leadership": 5,
+   "domain": 2,
+   "remote": 3,
+   "comp": 5,
+   "industry": 3
+  },
+  "fitNotes": {
+   "leadership": "P&L leadership of an operating unit reporting to a division vice president.",
+   "domain": "Growth, capture and program execution overlap; required space-domain experience is the gap.",
+   "remote": "Posting says the role cannot be remote; the requisition is listed in Linthicum, MD.",
+   "comp": "Posted range $263,000-$394,500; the whole band is above the track floor.",
+   "industry": "Defense space payloads at a large prime."
+  },
+  "intel": {
+   "size": "Not determined",
+   "hq": "Falls Church, VA",
+   "remotePolicy": "Cannot be remote per posting",
+   "news": "Not determined",
+   "levelHistory": "Not determined"
+  }
+ },
+ {
+  "verified": "2026-12-25",
+  "lastVerified": "2026-12-25",
+  "expiresOn": "",
+  "key": "caci--director-strategic-capture--reston-va-334134",
+  "track": "Executive",
+  "score": 65,
+  "title": "Director, Strategic Capture",
+  "company": "CACI",
+  "sector": "Defense",
+  "level": "Director",
+  "location": "Reston, VA",
+  "workModel": "Onsite - cleared site",
+  "salary": "$158,000-$347,600 (posted range)",
+  "salaryMin": 158000,
+  "salaryMax": 347600,
+  "roleType": "Growth / Capture",
+  "priority": "Stretch",
+  "clearance": "Active Required",
+  "url": "https://caci.wd1.myworkdayjobs.com/External/job/Reston-VA-US/Director--Strategic-Capture_334134",
+  "notes": "Senior capture leader running large federal pursuits end to end, from qualification through proposal and award, for new business and recompetes - your opportunity-owner, color-team and capture-to-execution experience maps directly - onsite in Reston VA with up to 10% local travel - your active clearance is a differentiator",
+  "posted": "2026-12-14",
+  "verifiedNote": "Read CACI Workday detail via tenant CXS 2026-12-21: canApply true, start date 2026-12-14, remoteType Onsite, location Reston VA, minimum clearance required to start, travel up to 10% local, posted range $158,000-$347,600. Body describes leading cross-functional capture teams on large competitive federal pursuits. Re-opened 2026-12-25: CACI Workday CXS canApply true; start date 2026-12-14; Onsite, Reston VA; $158,000-$347,600 unchanged.",
+  "fit": {
+   "leadership": 4,
+   "domain": 3,
+   "remote": 3,
+   "comp": 4,
+   "industry": 4
+  },
+  "fitNotes": {
+   "leadership": "Director-level capture lead for large strategic pursuits, leading cross-functional teams.",
+   "domain": "Capture lifecycle and proposal work overlap your business development background; full-time capture is a shift from delivery leadership.",
+   "remote": "Requisition is marked Onsite (remoteType Onsite) in Reston, VA; travel up to 10% local.",
+   "comp": "Posted range $158,000-$347,600; the maximum clears the track floor.",
+   "industry": "Defense and federal integrator."
+  },
+  "intel": {
+   "size": "Not determined",
+   "hq": "Reston, VA",
+   "remotePolicy": "Onsite per posting",
+   "news": "Not determined",
+   "levelHistory": "Not determined"
+  },
+  "postedDate": "2026-12-14",
+  "id": 14
+ },
+ {
+  "id": 15,
   "key": "leidos--senior-program-manager-icam--chantilly-va-r-00199687",
   "track": "PM / RMF",
   "score": 92,
@@ -752,7 +705,101 @@
   }
  },
  {
+  "id": 16,
+  "key": "caci--program-manager-intel--columbia-md-333795",
+  "track": "PM / RMF",
+  "score": 91,
+  "title": "Program Manager-Intel",
+  "company": "CACI",
+  "sector": "Defense",
+  "level": "Senior / Lead",
+  "location": "Columbia, MD (also Hanover, MD)",
+  "workModel": "Onsite - cleared site",
+  "salary": "$137,400-$302,300 (posted range)",
+  "salaryMin": 137400,
+  "salaryMax": 302300,
+  "roleType": "Program Management",
+  "priority": "High",
+  "clearance": "Active Required",
+  "url": "https://caci.wd1.myworkdayjobs.com/External/job/Columbia-MD-US/Program-Manager-Intel_333795",
+  "notes": "Program Manager with full cost, schedule and performance responsibility for an intelligence community contract, main contact for the contracting officer and customer - asks for 12+ years on large intelligence community programs, multi-vendor contracts, FAR knowledge and a PMP, which you hold - confirm you can document three years of earned value reporting - one contract, so a step down in managed scope from a division lead - Columbia and Hanover are both a short commute from Ellicott City - no travel - your active clearance is a differentiator",
+  "posted": "2026-12-22",
+  "postedDate": "2026-12-22",
+  "expiresOn": "",
+  "verified": "2026-12-25",
+  "lastVerified": "2026-12-25",
+  "verifiedNote": "Read the CACI Workday posting via tenant CXS 2026-12-25: canApply true, start date 2026-12-22, Columbia MD with Hanover MD as an additional location, remoteType Onsite, no travel, active clearance required to start, 12+ years program or project management, PMP required, three years with earned value or similar reporting, posted range $137,400-$302,300.",
+  "fit": {
+   "leadership": 4,
+   "domain": 4,
+   "remote": 3,
+   "comp": 5,
+   "industry": 5
+  },
+  "fitNotes": {
+   "leadership": "Full contract ownership with staffing, budgets and direction of junior program managers.",
+   "domain": "Contract, subcontractor, risk and financial management match; the posting has little cyber risk content.",
+   "remote": "Requisition is marked Onsite in Columbia, MD, with Hanover, MD listed as well.",
+   "comp": "Posted range $137,400-$302,300; the maximum is far above the track floor.",
+   "industry": "Intelligence community program at a large integrator."
+  },
+  "intel": {
+   "size": "Not determined",
+   "hq": "Reston, VA",
+   "remotePolicy": "Onsite per posting",
+   "news": "Not determined",
+   "levelHistory": "Not determined"
+  }
+ },
+ {
   "id": 17,
+  "key": "parsons--program-manager-cyber-forensics--linthicum-md",
+  "track": "PM / RMF",
+  "score": 88,
+  "title": "Program Manager- Cyber Forensics",
+  "company": "Parsons",
+  "sector": "Defense",
+  "level": "Senior / Lead",
+  "location": "Linthicum, MD",
+  "workModel": "Onsite - cleared site",
+  "salary": "$134,100-$241,400 plus incentive (posted range)",
+  "salaryMin": 134100,
+  "salaryMax": 241400,
+  "roleType": "Program Management",
+  "priority": "High",
+  "clearance": "Active Required",
+  "url": "https://parsons.wd5.myworkdayjobs.com/Search/job/US---MD-Linthicum/Program-Manager--Cyber-Forensics_R188460",
+  "notes": "Leads a large cyber forensics team for a government customer as the primary interface, covering staffing, delivery, risk and financial monitoring - asks for 15+ years, an active PMP and recent experience setting manpower for programs of similar size, all in your background - forensics itself is a desired skill, not a required one - a single program, so a step down in managed scope - Linthicum is a short commute from Ellicott City - the requisition is marked Office - your active clearance is a differentiator",
+  "posted": "2026-12-03",
+  "postedDate": "2026-12-03",
+  "expiresOn": "",
+  "verified": "2026-12-25",
+  "lastVerified": "2026-12-25",
+  "verifiedNote": "Read the Parsons Workday posting via tenant CXS 2026-12-25: canApply true, start date 2026-12-03, Linthicum MD, remoteType Office, active clearance and active PMP required, bachelors plus 15+ years, posted range $134,100-$241,400 with incentive compensation.",
+  "fit": {
+   "leadership": 4,
+   "domain": 4,
+   "remote": 3,
+   "comp": 4,
+   "industry": 5
+  },
+  "fitNotes": {
+   "leadership": "Leads a large technical team with staffing, performance and customer ownership.",
+   "domain": "Cybersecurity program leadership; digital forensics is the narrower specialty.",
+   "remote": "Requisition is marked Office in Linthicum, MD; the body does not mention telework.",
+   "comp": "Posted range $134,100-$241,400 plus incentive eligibility; the maximum clears the track floor.",
+   "industry": "Government cybersecurity mission support."
+  },
+  "intel": {
+   "size": "Not determined",
+   "hq": "Chantilly, VA",
+   "remotePolicy": "Office per posting",
+   "news": "Not determined",
+   "levelHistory": "Not determined"
+  }
+ },
+ {
+  "id": 18,
   "key": "wiz--senior-manager-public-sector-compliance-operations--remote-us",
   "track": "PM / RMF",
   "score": 87,
@@ -773,9 +820,9 @@
   "posted": "2026-12-16",
   "postedDate": "2026-12-16",
   "expiresOn": "2027-01-08",
-  "verified": "2026-12-23",
-  "lastVerified": "2026-12-23",
-  "verifiedNote": "Read the posting on the Wiz careers page and Greenhouse index 2026-12-18: open, Remote - USA, candidates must reside in the contiguous United States, first published 2026-12-16, application deadline 01/08/2027, base range $192,000-$262,000. Re-verified 2026-12-21: still listed on the Greenhouse board index (wizinc) with the same title and location. Re-verified 2026-12-23: Wiz careers page open; Remote - USA; $192,000-$262,000; application deadline 01/08/2027.",
+  "verified": "2026-12-25",
+  "lastVerified": "2026-12-25",
+  "verifiedNote": "Read the posting on the Wiz careers page and Greenhouse index 2026-12-18: open, Remote - USA, candidates must reside in the contiguous United States, first published 2026-12-16, application deadline 01/08/2027, base range $192,000-$262,000. Re-verified 2026-12-21: still listed on the Greenhouse board index (wizinc) with the same title and location. Re-verified 2026-12-23: Wiz careers page open; Remote - USA; $192,000-$262,000; application deadline 01/08/2027. Re-verified 2026-12-25: on the live Greenhouse board; Remote - USA; $192,000-$262,000.",
   "fit": {
    "leadership": 4,
    "domain": 5,
@@ -799,7 +846,7 @@
   }
  },
  {
-  "id": 18,
+  "id": 19,
   "key": "leidos--program-manager--chantilly-va-r-00199615",
   "track": "PM / RMF",
   "score": 83,
@@ -846,7 +893,7 @@
   }
  },
  {
-  "id": 19,
+  "id": 20,
   "key": "leidos--program-manager--fort-meade-md-r-00199390",
   "track": "PM / RMF",
   "score": 81,
@@ -893,7 +940,7 @@
   }
  },
  {
-  "id": 20,
+  "id": 21,
   "key": "dcsa--it-technical-program-manager--hanover-md",
   "track": "PM / RMF",
   "score": 80,
@@ -940,7 +987,54 @@
   }
  },
  {
-  "id": 21,
+  "id": 22,
+  "key": "caci--deputy-program-manager--annapolis-junction-md-336511",
+  "track": "PM / RMF",
+  "score": 80,
+  "title": "Deputy Program Manager",
+  "company": "CACI",
+  "sector": "Defense",
+  "level": "Senior / Lead",
+  "location": "Annapolis Junction, MD",
+  "workModel": "Onsite - cleared site",
+  "salary": "$109,800-$241,600 (posted range)",
+  "salaryMin": 109800,
+  "salaryMax": 241600,
+  "roleType": "Program Management",
+  "priority": "Medium",
+  "clearance": "Active Required",
+  "url": "https://caci.wd1.myworkdayjobs.com/External/job/Annapolis-Junction-MD-US/Deputy-Program-Manager_336511",
+  "notes": "Deputy with responsibility for contract cost, schedule and performance and direct contact with the contracting officer and government program manager - asks for 10 years on similar programs, multi-vendor experience, FAR and DFARS knowledge and a PMP or equivalent, which you meet - confirm one year of earned value experience - a deputy seat and a clear step down in managed scope - a short commute at Annapolis Junction - local travel up to 10% - your active clearance is a differentiator",
+  "posted": "2026-12-23",
+  "postedDate": "2026-12-23",
+  "expiresOn": "",
+  "verified": "2026-12-25",
+  "lastVerified": "2026-12-25",
+  "verifiedNote": "Read the CACI Workday posting via tenant CXS 2026-12-25: canApply true, start date 2026-12-23, Annapolis Junction MD, remoteType Onsite, local travel up to 10%, active clearance required to start, 10 years as a program or project manager, PMP or equivalent certification required, posted range $109,800-$241,600.",
+  "fit": {
+   "leadership": 3,
+   "domain": 4,
+   "remote": 3,
+   "comp": 4,
+   "industry": 5
+  },
+  "fitNotes": {
+   "leadership": "Deputy seat with budget, staffing and customer reporting duties under a program manager.",
+   "domain": "Contract performance, risk and subcontract management match your background.",
+   "remote": "Requisition is marked Onsite in Annapolis Junction, MD.",
+   "comp": "Posted range $109,800-$241,600; the maximum clears the track floor, the start is well below it.",
+   "industry": "Intelligence community program at a large integrator."
+  },
+  "intel": {
+   "size": "Not determined",
+   "hq": "Reston, VA",
+   "remotePolicy": "Onsite per posting",
+   "news": "Not determined",
+   "levelHistory": "Not determined"
+  }
+ },
+ {
+  "id": 23,
   "key": "gdit--senior-program-manager--washington-dc-rq232496",
   "track": "PM / RMF",
   "score": 78,
@@ -987,7 +1081,54 @@
   }
  },
  {
-  "id": 22,
+  "id": 24,
+  "key": "disa--it-project-manager-plcypln-infosec--fort-meade-md",
+  "track": "PM / RMF",
+  "score": 78,
+  "title": "IT Project Manager (PLCYPLN/INFOSEC)",
+  "company": "Defense Information Systems Agency",
+  "sector": "Defense",
+  "level": "Senior / Lead",
+  "location": "Fort Meade, MD",
+  "workModel": "Cleared site - limited telework",
+  "salary": "$143,913-$187,093 (GG-14)",
+  "salaryMin": 143913,
+  "salaryMax": 187093,
+  "roleType": "Project Management",
+  "priority": "Medium",
+  "clearance": "Eligible/Sponsor",
+  "url": "https://www.usajobs.gov/job/897651400",
+  "notes": "APPLY NOW: closes December 31, 2026 - federal Cyber Excepted Service project manager at DISA supporting the US Cyber Command mission, open to all U.S. citizens - tracks schedules, cost and architecture compliance with senior agency leaders - the experience test is leading IT project scope, schedule and budget, which you meet easily - non-supervisory, so a large step down in managed scope - the advertised start is below the track floor - telework is as determined by agency policy, not remote - your active clearance is a differentiator",
+  "posted": "2026-12-24",
+  "postedDate": "2026-12-24",
+  "expiresOn": "2026-12-31",
+  "verified": "2026-12-25",
+  "lastVerified": "2026-12-25",
+  "verifiedNote": "Read USAJOBS announcement 897651400 on 2026-12-25: accepting applications, open 12/24/2026 to 12/31/2026, open to the public, Fort Meade MD, GG-14 $143,913-$187,093, telework eligible as determined by agency policy, not a remote job, permanent, non-supervisory, high-level clearance required.",
+  "fit": {
+   "leadership": 2,
+   "domain": 4,
+   "remote": 3,
+   "comp": 3,
+   "industry": 5
+  },
+  "fitNotes": {
+   "leadership": "Non-supervisory senior project manager; coordinates with senior agency leaders.",
+   "domain": "IT and information security project management in a defense agency.",
+   "remote": "Announcement says telework eligible as determined by the agency policy, and not a remote job.",
+   "comp": "GG-14 range $143,913-$187,093; the maximum clears the track floor but the start does not.",
+   "industry": "Defense agency supporting a cyber mission."
+  },
+  "intel": {
+   "size": "Not determined",
+   "hq": "Fort Meade, MD",
+   "remotePolicy": "Telework as determined by agency policy",
+   "news": "Not determined",
+   "levelHistory": "Not determined"
+  }
+ },
+ {
+  "id": 25,
   "key": "stripe--security-grc-staff-program-manager--remote-us",
   "track": "PM / RMF",
   "score": 77,
@@ -1008,9 +1149,9 @@
   "posted": "2026-12-15",
   "postedDate": "2026-12-15",
   "expiresOn": "",
-  "verified": "2026-12-23",
-  "lastVerified": "2026-12-23",
-  "verifiedNote": "Read the posting on stripe.com and the Greenhouse index 2026-12-18: open, Remote in United States, first published 2026-12-15, US base range $193,600-$290,400, stated to be an individual contributor role. Re-verified 2026-12-21: still listed on the Greenhouse board index (stripe) with the same title and location. Re-verified 2026-12-23: stripe.com page open; Remote in United States; $193,600-$290,400.",
+  "verified": "2026-12-25",
+  "lastVerified": "2026-12-25",
+  "verifiedNote": "Read the posting on stripe.com and the Greenhouse index 2026-12-18: open, Remote in United States, first published 2026-12-15, US base range $193,600-$290,400, stated to be an individual contributor role. Re-verified 2026-12-21: still listed on the Greenhouse board index (stripe) with the same title and location. Re-verified 2026-12-23: stripe.com page open; Remote in United States; $193,600-$290,400. Re-verified 2026-12-25: on the live Greenhouse board with the same title and location tier; posting opened.",
   "fit": {
    "leadership": 2,
    "domain": 4,
@@ -1034,7 +1175,7 @@
   }
  },
  {
-  "id": 23,
+  "id": 26,
   "key": "prma--supervisory-it-specialist-plcypln-infosec--alexandria-va",
   "track": "PM / RMF",
   "score": 77,
@@ -1081,7 +1222,7 @@
   }
  },
  {
-  "id": 24,
+  "id": 27,
   "key": "caci--program-manager-hr-modernization--reston-va",
   "track": "PM / RMF",
   "score": 77,
@@ -1128,7 +1269,54 @@
   }
  },
  {
-  "id": 25,
+  "id": 28,
+  "key": "caci--distinguished-advisor-strategic-program-execution--reston-va-335563",
+  "track": "PM / RMF",
+  "score": 77,
+  "title": "Distinguished Advisor - Strategic Program Execution",
+  "company": "CACI",
+  "sector": "Defense",
+  "level": "Senior / Lead",
+  "location": "Reston, VA",
+  "workModel": "Onsite - cleared site",
+  "salary": "$144,900-$318,700 (posted range)",
+  "salaryMin": 144900,
+  "salaryMax": 318700,
+  "roleType": "Program Management",
+  "priority": "Medium",
+  "clearance": "Active Required",
+  "url": "https://caci.wd1.myworkdayjobs.com/External/job/Reston-VA-US/Distinguished-Advisor---Strategic-Program-Execution_335563",
+  "notes": "Senior advisor to program managers and executives on startups, transitions and program recoveries - asks for 15+ years in defense or federal technology and 12+ years of senior leadership over major programs, with financial, subcontract and capture depth, close to your record - you would coach leaders rather than hold authority, so weigh the loss of P&L ownership - the focus is aerospace and mission systems rather than cyber risk - onsite in Reston with travel up to 10% - your active clearance is a differentiator",
+  "posted": "2026-12-02",
+  "postedDate": "2026-12-02",
+  "expiresOn": "",
+  "verified": "2026-12-25",
+  "lastVerified": "2026-12-25",
+  "verifiedNote": "Read the CACI Workday posting via tenant CXS 2026-12-25: canApply true, start date 2026-12-02, Reston VA, remoteType Onsite, travel up to 10%, active clearance required, 15+ years in the industry and 12+ years of senior leadership, posted range $144,900-$318,700.",
+  "fit": {
+   "leadership": 3,
+   "domain": 4,
+   "remote": 3,
+   "comp": 5,
+   "industry": 4
+  },
+  "fitNotes": {
+   "leadership": "Advises program and portfolio leaders; no direct team or P&L.",
+   "domain": "Program governance, recovery and financial oversight match; aerospace systems emphasis is the gap.",
+   "remote": "Requisition is marked Onsite in Reston, VA.",
+   "comp": "Posted range $144,900-$318,700; the maximum is far above the track floor.",
+   "industry": "Defense and intelligence programs at a large integrator."
+  },
+  "intel": {
+   "size": "Not determined",
+   "hq": "Reston, VA",
+   "remotePolicy": "Onsite per posting",
+   "news": "Not determined",
+   "levelHistory": "Not determined"
+  }
+ },
+ {
+  "id": 29,
   "key": "regscale--director-services-delivery--remote-us",
   "track": "PM / RMF",
   "score": 76,
@@ -1149,9 +1337,9 @@
   "posted": "2026-11-25",
   "postedDate": "2026-11-25",
   "expiresOn": "",
-  "verified": "2026-12-23",
-  "lastVerified": "2026-12-23",
-  "verifiedNote": "Read the RegScale Ashby job-board API 2026-12-16: listed, published 2026-11-25, workplaceType Remote, body says the position is fully remote with an option of the Boston or DC area offices, travel up to 25%, U.S. citizen required, 10+ years SaaS services delivery and 5+ years leading teams. No salary is published; the figure shown is an estimate. Re-verified 2026-12-18: listed on the Ashby board index; fully remote with travel up to 25%; published 2026-11-25; no salary published. Re-verified 2026-12-21: still listed on the Ashby board index (RegScale) with the same title and location. Re-verified 2026-12-23: on the live Ashby board; body says fully remote; no salary published.",
+  "verified": "2026-12-25",
+  "lastVerified": "2026-12-25",
+  "verifiedNote": "Read the RegScale Ashby job-board API 2026-12-16: listed, published 2026-11-25, workplaceType Remote, body says the position is fully remote with an option of the Boston or DC area offices, travel up to 25%, U.S. citizen required, 10+ years SaaS services delivery and 5+ years leading teams. No salary is published; the figure shown is an estimate. Re-verified 2026-12-18: listed on the Ashby board index; fully remote with travel up to 25%; published 2026-11-25; no salary published. Re-verified 2026-12-21: still listed on the Ashby board index (RegScale) with the same title and location. Re-verified 2026-12-23: on the live Ashby board; body says fully remote; no salary published. Re-verified 2026-12-25: on the live Ashby board; Remote; body says fully remote with optional Boston or DC area offices.",
   "fit": {
    "leadership": 4,
    "domain": 4,
@@ -1175,8 +1363,8 @@
   }
  },
  {
-  "verified": "2026-12-21",
-  "lastVerified": "2026-12-21",
+  "verified": "2026-12-25",
+  "lastVerified": "2026-12-25",
   "expiresOn": "2027-03-18",
   "key": "booz-allen--deputy-program-manager--fort-meade-md",
   "track": "PM / RMF",
@@ -1196,7 +1384,7 @@
   "url": "https://bah.wd1.myworkdayjobs.com/BAH_Jobs/job/Fort-Meade-MD/Technical-Project-Manager_R0253957",
   "notes": "Deputy PM for multi-disciplinary enterprise IT, cybersecurity and cloud programs - asks for leading teams of 50+ FTE, budgets and portfolios, and knowledge of NIST SP 800-53 and RMF, all squarely in your background - a deputy seat and a step down in managed scope from a division lead - close to home at Fort Meade - posting does not state a work model, so ask about onsite expectations",
   "posted": "2026-12-18",
-  "verifiedNote": "Read Booz Allen Workday detail via tenant CXS 2026-12-21: canApply true, start date 2026-12-18, end date 2027-03-18, locations Fort Meade MD, McLean VA and Mechanicsburg PA, Secret clearance listed, posted range $99,000-$225,000. Body lists 50+ FTE team leadership, budgets and NIST SP 800-53 / RMF knowledge; work model given only as standard remote/hybrid/onsite boilerplate.",
+  "verifiedNote": "Read Booz Allen Workday detail via tenant CXS 2026-12-21: canApply true, start date 2026-12-18, end date 2027-03-18, locations Fort Meade MD, McLean VA and Mechanicsburg PA, Secret clearance listed, posted range $99,000-$225,000. Body lists 50+ FTE team leadership, budgets and NIST SP 800-53 / RMF knowledge; work model given only as standard remote/hybrid/onsite boilerplate. Re-verified 2026-12-25: Booz Allen Workday CXS canApply true; Fort Meade MD; closes 2027-03-18; $99,000-$225,000.",
   "fit": {
    "leadership": 4,
    "domain": 5,
@@ -1219,10 +1407,10 @@
    "levelHistory": "Not determined"
   },
   "postedDate": "2026-12-18",
-  "id": 26
+  "id": 30
  },
  {
-  "id": 27,
+  "id": 31,
   "key": "stripe--staff-program-manager-security-business-enablement--remote-us",
   "track": "PM / RMF",
   "score": 75,
@@ -1243,9 +1431,9 @@
   "posted": "2026-12-17",
   "postedDate": "2026-12-17",
   "expiresOn": "",
-  "verified": "2026-12-23",
-  "lastVerified": "2026-12-23",
-  "verifiedNote": "Read the posting on stripe.com and the Greenhouse board API 2026-12-23: open, Remote in United States, first published 2026-12-17, US base range $193,600-$290,400, 8+ years in information security, compliance or assurance.",
+  "verified": "2026-12-25",
+  "lastVerified": "2026-12-25",
+  "verifiedNote": "Read the posting on stripe.com and the Greenhouse board API 2026-12-23: open, Remote in United States, first published 2026-12-17, US base range $193,600-$290,400, 8+ years in information security, compliance or assurance. Re-verified 2026-12-25: on the live Greenhouse board with the same title and location tier; posting opened.",
   "fit": {
    "leadership": 2,
    "domain": 4,
@@ -1269,7 +1457,7 @@
   }
  },
  {
-  "id": 28,
+  "id": 32,
   "key": "leidos--deputy-program-manager--annapolis-junction-md",
   "track": "PM / RMF",
   "score": 74,
@@ -1316,7 +1504,7 @@
   }
  },
  {
-  "id": 29,
+  "id": 33,
   "key": "leidos--program-manager--gaithersburg-md",
   "track": "PM / RMF",
   "score": 74,
@@ -1363,7 +1551,7 @@
   }
  },
  {
-  "id": 30,
+  "id": 34,
   "key": "snowflake--technical-program-manager-national-security--mclean-va",
   "track": "PM / RMF",
   "score": 74,
@@ -1384,9 +1572,9 @@
   "posted": "2026-12-16",
   "postedDate": "2026-12-16",
   "expiresOn": "",
-  "verified": "2026-12-23",
-  "lastVerified": "2026-12-23",
-  "verifiedNote": "Read the posting on the Snowflake Ashby board 2026-12-18: listed, McLean, VA, published 2026-12-16, range $166K-$238K, active clearance required, work in classified environments and an accredited facility. Re-verified 2026-12-21: still listed on the Ashby board index (snowflake) with the same title and location. Re-verified 2026-12-23: on the live Ashby board; McLean, VA; $166K-$238K.",
+  "verified": "2026-12-25",
+  "lastVerified": "2026-12-25",
+  "verifiedNote": "Read the posting on the Snowflake Ashby board 2026-12-18: listed, McLean, VA, published 2026-12-16, range $166K-$238K, active clearance required, work in classified environments and an accredited facility. Re-verified 2026-12-21: still listed on the Ashby board index (snowflake) with the same title and location. Re-verified 2026-12-23: on the live Ashby board; McLean, VA; $166K-$238K. Re-verified 2026-12-25: on the live Ashby board; McLean VA; $166K-$238K.",
   "fit": {
    "leadership": 2,
    "domain": 4,
@@ -1410,7 +1598,7 @@
   }
  },
  {
-  "id": 31,
+  "id": 35,
   "key": "booz-allen--ai-program-manager--arlington-va",
   "track": "PM / RMF",
   "score": 73,
@@ -1457,7 +1645,7 @@
   }
  },
  {
-  "id": 32,
+  "id": 36,
   "key": "caci--technical-program-manager--annapolis-junction-md",
   "track": "PM / RMF",
   "score": 72,
@@ -1504,54 +1692,7 @@
   }
  },
  {
-  "id": 33,
-  "key": "gdit--it-program-manager--mclean-va",
-  "track": "PM / RMF",
-  "score": 72,
-  "title": "IT Program Manager, TS/SCI with Polygraph",
-  "company": "General Dynamics Information Technology",
-  "sector": "Defense",
-  "level": "Senior / Lead",
-  "location": "McLean, VA",
-  "workModel": "Onsite - cleared site",
-  "salary": "$186,542-$252,379 (posted range)",
-  "salaryMin": 186542,
-  "salaryMax": 252379,
-  "roleType": "Program Management",
-  "priority": "Stretch",
-  "clearance": "Active Required",
-  "url": "https://gdit.wd5.myworkdayjobs.com/External_Career_Site/job/USA-VA-McLean/IT-Program-Manager--TS-SCI-with-Polygraph_RQ232600-1",
-  "notes": "IT Program Manager consolidating technical support and development for a government sponsor - writes the phased project plan, Agile, document and service management plans - 15+ years required - the whole pay range clears the track floor - more hands-on planning than people leadership, so a step down in managed scope - fully onsite in McLean - your active clearance is a differentiator",
-  "posted": "2026-12-14",
-  "postedDate": "2026-12-14",
-  "expiresOn": "",
-  "verified": "2026-12-21",
-  "lastVerified": "2026-12-21",
-  "verifiedNote": "Read the GDIT Workday posting via tenant CXS 2026-12-16: canApply true, start date 2026-12-14, McLean VA, Telecommuting Options Onsite, active clearance required, 15+ years, likely salary range $186,542-$252,379. Re-verified 2026-12-21: GDIT Workday CXS canApply true; location and posted range unchanged.",
-  "fit": {
-   "leadership": 3,
-   "domain": 3,
-   "remote": 3,
-   "comp": 5,
-   "industry": 5
-  },
-  "fitNotes": {
-   "leadership": "Program planning and consolidation lead; the posting does not describe a large direct team.",
-   "domain": "IT support consolidation and service management - program overlap, lighter on cyber risk.",
-   "remote": "Posting states Telecommuting Options: Onsite, Work Location McLean, VA.",
-   "comp": "Posted range $186,542-$252,379; the whole range clears the track floor.",
-   "industry": "Intelligence customer at a large integrator."
-  },
-  "intel": {
-   "size": "Not determined",
-   "hq": "Falls Church, VA",
-   "remotePolicy": "Onsite per posting",
-   "news": "Not determined",
-   "levelHistory": "Not determined"
-  }
- },
- {
-  "id": 34,
+  "id": 37,
   "key": "booz-allen--cybersecurity-sme-lead--fort-belvoir-va",
   "track": "PM / RMF",
   "score": 72,
@@ -1598,7 +1739,7 @@
   }
  },
  {
-  "id": 35,
+  "id": 38,
   "key": "saic--program-manager--mclean-va",
   "track": "PM / RMF",
   "score": 72,
@@ -1645,7 +1786,101 @@
   }
  },
  {
-  "id": 36,
+  "id": 39,
+  "key": "booz-allen--cybersecurity-risk-management-team-lead--alexandria-va",
+  "track": "PM / RMF",
+  "score": 72,
+  "title": "Cybersecurity Risk Management Team Lead",
+  "company": "Booz Allen Hamilton",
+  "sector": "Defense",
+  "level": "Senior / Lead",
+  "location": "Alexandria, VA",
+  "workModel": "Onsite - cleared site",
+  "salary": "$86,800-$198,000 (posted range)",
+  "salaryMin": 86800,
+  "salaryMax": 198000,
+  "roleType": "GRC / Risk",
+  "priority": "Stretch",
+  "clearance": "Active Required",
+  "url": "https://bah.wd1.myworkdayjobs.com/BAH_Jobs/job/Alexandria-VA/Cybersecurity-Risk-Management-Team-Lead_R0255312",
+  "notes": "Leads assessment of Department of War cyber policy coverage and software supply chain risk, staffing decision packages for senior leaders - your cyber risk background fits - the gap to address is policy staff work: decision memos, congressional responses and direct service to senior defense leaders - asks for only 6+ years, so a large step down in managed scope - only the top of the range clears the track floor - posting does not state a work model beyond the Alexandria location - your active clearance is a differentiator",
+  "posted": "2026-12-14",
+  "postedDate": "2026-12-14",
+  "expiresOn": "2027-03-14",
+  "verified": "2026-12-25",
+  "lastVerified": "2026-12-25",
+  "verifiedNote": "Read the Booz Allen Workday posting via tenant CXS 2026-12-25: canApply true, start date 2026-12-14, end date 2027-03-14, body says the position is located in Alexandria VA, active clearance required, bachelors plus 6+ years, posted range $86,800-$198,000. Work model given only as standard boilerplate.",
+  "fit": {
+   "leadership": 3,
+   "domain": 4,
+   "remote": 2,
+   "comp": 2,
+   "industry": 5
+  },
+  "fitNotes": {
+   "leadership": "Leads a team and taskers for a senior client; small span.",
+   "domain": "Cyber risk management and NIST knowledge match; supply chain policy is the specialty.",
+   "remote": "Posting says the position is located in Alexandria, VA and does not state a work model.",
+   "comp": "Posted range $86,800-$198,000; only the top clears the track floor.",
+   "industry": "Defense cyber policy consulting."
+  },
+  "intel": {
+   "size": "Not determined",
+   "hq": "McLean, VA",
+   "remotePolicy": "Not stated in posting",
+   "news": "Not determined",
+   "levelHistory": "Not determined"
+  }
+ },
+ {
+  "id": 40,
+  "key": "leidos--delivery-order-sr-project-manager-cam--annapolis-junction-md-r-00198179",
+  "track": "PM / RMF",
+  "score": 72,
+  "title": "Delivery Order Sr. Project Manager and Control Account Manager (CAM) TS/SCI Polygraph",
+  "company": "Leidos",
+  "sector": "Defense",
+  "level": "Senior / Lead",
+  "location": "Annapolis Junction, MD",
+  "workModel": "Onsite - cleared site",
+  "salary": "$119,850-$216,200 (posted range)",
+  "salaryMin": 119850,
+  "salaryMax": 216200,
+  "roleType": "Project Management",
+  "priority": "Stretch",
+  "clearance": "Active Required",
+  "url": "https://leidos.wd5.myworkdayjobs.com/External/job/Annapolis-Junction-MD/Delivery-Order-Sr-Project-Manager-and-Control-Account-Manager--CAM--TS-SCI-Polygraph_R-00198179-1",
+  "notes": "Leads a small team of delivery order and control account managers on a large cyber and analytics program - your task order, budget and staffing experience fits, and PMP is strongly preferred - the gap to check first: it requires full-time control account manager or task order lead experience within the last three years, plus Agile work - a clear step down in managed scope - a short commute at Annapolis Junction - the posting does not state a work model - your active clearance is a differentiator",
+  "posted": "2026-12-02",
+  "postedDate": "2026-12-02",
+  "expiresOn": "",
+  "verified": "2026-12-25",
+  "lastVerified": "2026-12-25",
+  "verifiedNote": "Read the Leidos Workday posting via tenant CXS 2026-12-25: canApply true, original posting December 2, 2026, Annapolis Junction MD, active clearance required, bachelors plus 10 years, control account manager or equivalent experience within three years required, posted range $119,850-$216,200. The posting does not state a work model.",
+  "fit": {
+   "leadership": 3,
+   "domain": 3,
+   "remote": 2,
+   "comp": 3,
+   "industry": 5
+  },
+  "fitNotes": {
+   "leadership": "Leads a small team of delivery order and control account managers.",
+   "domain": "Task order cost, schedule and risk control overlap; earned value depth is the gap.",
+   "remote": "The posting names Annapolis Junction, MD and does not state a work model.",
+   "comp": "Posted range $119,850-$216,200; the maximum clears the track floor.",
+   "industry": "Intelligence community cyber program at a large integrator."
+  },
+  "intel": {
+   "size": "Not determined",
+   "hq": "Reston, VA",
+   "remotePolicy": "Not stated in posting",
+   "news": "Not determined",
+   "levelHistory": "Not determined"
+  }
+ },
+ {
+  "id": 41,
   "key": "gitlab--senior-program-manager-enterprise-technology-and-ai--remote-us",
   "track": "PM / RMF",
   "score": 71,
@@ -1666,9 +1901,9 @@
   "posted": "2026-12-07",
   "postedDate": "2026-12-07",
   "expiresOn": "",
-  "verified": "2026-12-23",
-  "lastVerified": "2026-12-23",
-  "verifiedNote": "Read the GitLab Greenhouse board posting 2026-12-16: listed on the live board index, first published 2026-12-07, location Remote, United States, 8+ years of program management, United States salary range $91,800-$213,600. Posting notes some roles carry location-based eligibility requirements. Re-verified 2026-12-18: on the Greenhouse board index; Remote, United States; first published 2026-12-07; United States range $91,800-$213,600. Re-verified 2026-12-21: still listed on the Greenhouse board index (gitlab) with the same title and location. Re-verified 2026-12-23: on the live Greenhouse board; Remote, United States; $91,800-$213,600.",
+  "verified": "2026-12-25",
+  "lastVerified": "2026-12-25",
+  "verifiedNote": "Read the GitLab Greenhouse board posting 2026-12-16: listed on the live board index, first published 2026-12-07, location Remote, United States, 8+ years of program management, United States salary range $91,800-$213,600. Posting notes some roles carry location-based eligibility requirements. Re-verified 2026-12-18: on the Greenhouse board index; Remote, United States; first published 2026-12-07; United States range $91,800-$213,600. Re-verified 2026-12-21: still listed on the Greenhouse board index (gitlab) with the same title and location. Re-verified 2026-12-23: on the live Greenhouse board; Remote, United States; $91,800-$213,600. Re-verified 2026-12-25: on the live Greenhouse board; Remote, United States; $91,800-$213,600.",
   "fit": {
    "leadership": 2,
    "domain": 4,
@@ -1692,7 +1927,7 @@
   }
  },
  {
-  "id": 37,
+  "id": 42,
   "key": "leidos--sr-project-manager-business-and-earned-value--annapolis-junction-md",
   "track": "PM / RMF",
   "score": 71,
@@ -1710,12 +1945,12 @@
   "clearance": "Active Required",
   "url": "https://leidos.wd5.myworkdayjobs.com/External/job/Annapolis-Junction-MD/Sr-Project-Manager-for-Business-and-Earned-Value--EVMS--TS-SCI-Polygraph_R-00198173",
   "notes": "Senior project manager for business and earned value on a very large technical program in the cyber and analytics business area - asks for complex multi-task programs of $50M+ a year, staff leadership and a workforce across multiple sites - a business-management seat, so a step down from running the program - confirm how deep the earned value requirement goes - Annapolis Junction is a short commute from Ellicott City - the posting does not state a work model - your active clearance is a differentiator",
-  "posted": "2026-12-07",
-  "postedDate": "2026-12-07",
+  "posted": "2026-12-02",
+  "postedDate": "2026-12-02",
   "expiresOn": "",
-  "verified": "2026-12-21",
-  "lastVerified": "2026-12-21",
-  "verifiedNote": "Read the Leidos Workday posting via tenant CXS 2026-12-16: canApply true, start date 2026-12-07 (the tenant shows that date on many postings; the requisition number falls between ones first posted 2026-11-30 and 2026-12-07), Annapolis Junction MD, active clearance required, 15 years with a bachelors or 13 with a masters, $50M+ annual program experience required, posted range $143,250-$258,500. The posting does not state a work model. Re-verified 2026-12-21: Leidos Workday CXS canApply true; location and posted range unchanged.",
+  "verified": "2026-12-25",
+  "lastVerified": "2026-12-25",
+  "verifiedNote": "Read the Leidos Workday posting via tenant CXS 2026-12-16: canApply true, start date 2026-12-07 (the tenant shows that date on many postings; the requisition number falls between ones first posted 2026-11-30 and 2026-12-07), Annapolis Junction MD, active clearance required, 15 years with a bachelors or 13 with a masters, $50M+ annual program experience required, posted range $143,250-$258,500. The posting does not state a work model. Re-verified 2026-12-21: Leidos Workday CXS canApply true; location and posted range unchanged. Re-verified 2026-12-25: Leidos Workday CXS canApply true; Annapolis Junction MD; $143,250-$258,500; the posting now shows an original posting date of December 2, 2026.",
   "fit": {
    "leadership": 3,
    "domain": 3,
@@ -1739,7 +1974,54 @@
   }
  },
  {
-  "id": 38,
+  "id": 43,
+  "key": "gdit--security-control-assessor--bethesda-md-rq232986",
+  "track": "PM / RMF",
+  "score": 71,
+  "title": "Security Control Assessor - TS/SCI with Polygraph",
+  "company": "GDIT",
+  "sector": "Defense",
+  "level": "Senior / Lead",
+  "location": "Bethesda, MD",
+  "workModel": "Onsite - cleared site",
+  "salary": "$156,037-$211,109 (likely range)",
+  "salaryMin": 156037,
+  "salaryMax": 211109,
+  "roleType": "RMF / A&A",
+  "priority": "Stretch",
+  "clearance": "Active Required",
+  "url": "https://gdit.wd5.myworkdayjobs.com/External_Career_Site/job/USA-MD-Bethesda/Security-Control-Assessor---TS-SCI-with-Polygraph_RQ232986-2",
+  "notes": "Hands-on assessor role testing controls, documenting risk and advising an intelligence community CISO - CISSP meets the certification and your controls assessment background is a direct match - two things to confirm first: one full year of assessments within the last three years, and three years assessing cloud environments - an individual-contributor seat and a large step down from leading assessors - fully onsite in Bethesda - your active clearance is a differentiator",
+  "posted": "2026-12-23",
+  "postedDate": "2026-12-23",
+  "expiresOn": "",
+  "verified": "2026-12-25",
+  "lastVerified": "2026-12-25",
+  "verifiedNote": "Read the GDIT Workday posting via tenant CXS 2026-12-25: canApply true, start date 2026-12-23, Bethesda MD, Telecommuting Options Onsite, active clearance required, 6+ years with recent assessor and cloud assessment experience, IAM Level III certification such as CISSP, likely salary range $156,037-$211,109.",
+  "fit": {
+   "leadership": 2,
+   "domain": 5,
+   "remote": 3,
+   "comp": 3,
+   "industry": 5
+  },
+  "fitNotes": {
+   "leadership": "Individual contributor; may lead technical exchange meetings.",
+   "domain": "Security controls assessment under NIST RMF and 800-53, a core part of your background.",
+   "remote": "Posting lists Telecommuting Options as Onsite in Bethesda, MD.",
+   "comp": "Likely range $156,037-$211,109; the maximum clears the track floor.",
+   "industry": "Intelligence community security assessment."
+  },
+  "intel": {
+   "size": "Not determined",
+   "hq": "Falls Church, VA",
+   "remotePolicy": "Onsite per posting",
+   "news": "Not determined",
+   "levelHistory": "Not determined"
+  }
+ },
+ {
+  "id": 44,
   "key": "leidos--navy-deputy-program-manager-program-execution--suitland-md",
   "track": "PM / RMF",
   "score": 70,
@@ -1760,9 +2042,9 @@
   "posted": "2026-11-30",
   "postedDate": "2026-11-30",
   "expiresOn": "",
-  "verified": "2026-12-21",
-  "lastVerified": "2026-12-21",
-  "verifiedNote": "Read the Leidos Workday posting page and tenant CXS 2026-12-02: canApply true, Original Posting November 30, 2026, locations Suitland MD and Washington DC, 'Onsite 4 - 5 days/week' at the National Maritime Intelligence Center in Suitland, current Top Secret with SCI eligibility required, 10+ years (bachelor's) or 8+ (master's), PMP preferred, pay range $131,300.00-$237,350.00. Re-verified via Leidos Workday tenant CXS 2026-12-07: still open (canApply true), onsite in Suitland MD 4-5 days per week, posted pay range $131,300-$237,350 unchanged. Re-verified via Leidos Workday tenant CXS 2026-12-11: still open (canApply true), Suitland MD with Washington DC, 'onsite in Suitland, MD 4 to 5 days per week', Top Secret with SCI eligibility, posted pay range now $135,250.00-$244,400.00 (salary fields updated). Re-verified 2026-12-16: Workday CXS canApply true; onsite in Suitland, MD 4 to 5 days per week; range $135,250-$244,400 unchanged. Re-verified 2026-12-21: Leidos Workday CXS canApply true; location and posted range unchanged.",
+  "verified": "2026-12-25",
+  "lastVerified": "2026-12-25",
+  "verifiedNote": "Read the Leidos Workday posting page and tenant CXS 2026-12-02: canApply true, Original Posting November 30, 2026, locations Suitland MD and Washington DC, 'Onsite 4 - 5 days/week' at the National Maritime Intelligence Center in Suitland, current Top Secret with SCI eligibility required, 10+ years (bachelor's) or 8+ (master's), PMP preferred, pay range $131,300.00-$237,350.00. Re-verified via Leidos Workday tenant CXS 2026-12-07: still open (canApply true), onsite in Suitland MD 4-5 days per week, posted pay range $131,300-$237,350 unchanged. Re-verified via Leidos Workday tenant CXS 2026-12-11: still open (canApply true), Suitland MD with Washington DC, 'onsite in Suitland, MD 4 to 5 days per week', Top Secret with SCI eligibility, posted pay range now $135,250.00-$244,400.00 (salary fields updated). Re-verified 2026-12-16: Workday CXS canApply true; onsite in Suitland, MD 4 to 5 days per week; range $135,250-$244,400 unchanged. Re-verified 2026-12-21: Leidos Workday CXS canApply true; location and posted range unchanged. Re-verified 2026-12-25: Leidos Workday CXS canApply true; original posting November 30, 2026; onsite in Suitland 4-5 days a week; $135,250-$244,400.",
   "fit": {
    "leadership": 3,
    "domain": 4,
@@ -1786,7 +2068,7 @@
   }
  },
  {
-  "id": 39,
+  "id": 45,
   "key": "caci--senior-information-system-security-officer--remote-us",
   "track": "PM / RMF",
   "score": 70,
@@ -1807,9 +2089,9 @@
   "posted": "2026-12-11",
   "postedDate": "2026-12-11",
   "expiresOn": "",
-  "verified": "2026-12-21",
-  "lastVerified": "2026-12-21",
-  "verifiedNote": "Read the CACI Workday posting via tenant CXS 2026-12-16: canApply true, start date 2026-12-11, Remote (Any State), remoteType Remote, no travel, no clearance required to start, 7+ years in information security, posted range $90,300-$189,600. Re-verified 2026-12-21: CACI Workday CXS canApply true; location and posted range unchanged.",
+  "verified": "2026-12-25",
+  "lastVerified": "2026-12-25",
+  "verifiedNote": "Read the CACI Workday posting via tenant CXS 2026-12-16: canApply true, start date 2026-12-11, Remote (Any State), remoteType Remote, no travel, no clearance required to start, 7+ years in information security, posted range $90,300-$189,600. Re-verified 2026-12-21: CACI Workday CXS canApply true; location and posted range unchanged. Re-verified 2026-12-25: CACI Workday CXS canApply true; Remote (Any State); $90,300-$189,600.",
   "fit": {
    "leadership": 2,
    "domain": 5,
@@ -1833,8 +2115,8 @@
   }
  },
  {
-  "verified": "2026-12-21",
-  "lastVerified": "2026-12-21",
+  "verified": "2026-12-25",
+  "lastVerified": "2026-12-25",
   "expiresOn": "",
   "key": "aws--senior-engagement-manager-wwps-proserve--arlington-va",
   "track": "PM / RMF",
@@ -1854,7 +2136,7 @@
   "url": "https://atoz.amazon/en-us/jobs/job/10624558",
   "notes": "Leads delivery of complex cloud migration and implementation projects for public sector customers - your program delivery and executive communication fit and your active clearance meets the requirement - the gaps are cloud: AWS knowledge and Agile team leadership at scale - a delivery seat and a step down in managed scope - posting does not state a work model, so ask about office attendance",
   "posted": "2026-12-14",
-  "verifiedNote": "Read the Amazon posting 10624558 on 2026-12-21: open with Apply now, posted Dec 14, 2026, Arlington and Herndon VA among the sites, Virginia base range $153,600-$207,700, active clearance required, no work model stated.",
+  "verifiedNote": "Read the Amazon posting 10624558 on 2026-12-21: open with Apply now, posted Dec 14, 2026, Arlington and Herndon VA among the sites, Virginia base range $153,600-$207,700, active clearance required, no work model stated. Re-verified 2026-12-25: Amazon posting open with Apply now; posted Dec 14, 2026; Virginia base range $153,600-$207,700; no work model stated.",
   "fit": {
    "leadership": 3,
    "domain": 3,
@@ -1877,10 +2159,10 @@
    "levelHistory": "Not determined"
   },
   "postedDate": "2026-12-14",
-  "id": 40
+  "id": 46
  },
  {
-  "id": 41,
+  "id": 47,
   "key": "booz-allen--it-project-manager--mclean-va",
   "track": "PM / RMF",
   "score": 70,
@@ -1927,7 +2209,54 @@
   }
  },
  {
-  "id": 42,
+  "id": 48,
+  "key": "odni--data-and-super-intelligence-project-manager--bethesda-md",
+  "track": "PM / RMF",
+  "score": 70,
+  "title": "Data & Super Intelligence (SI) Project Manager",
+  "company": "Office of the Director of National Intelligence",
+  "sector": "Defense",
+  "level": "Senior / Lead",
+  "location": "Bethesda, MD",
+  "workModel": "Onsite - cleared site",
+  "salary": "$173,146-$197,200 (GS-15)",
+  "salaryMin": 173146,
+  "salaryMax": 197200,
+  "roleType": "Project Management",
+  "priority": "Stretch",
+  "clearance": "Eligible/Sponsor",
+  "url": "https://www.usajobs.gov/job/896212400",
+  "notes": "APPLY NOW: closes December 28, 2026, or sooner once 100 applications are received - GS-15 project manager in the Intelligence Community CIO office, open to the public - leads complex data and AI projects, spend plans, risk and performance reviews - your program management and risk record fits, and the data and AI subject matter is the gap - non-supervisory, so a step down in managed scope - no telework - the advertised start is just below the track floor - your active clearance is a differentiator",
+  "posted": "2026-12-10",
+  "postedDate": "2026-12-10",
+  "expiresOn": "2026-12-28",
+  "verified": "2026-12-25",
+  "lastVerified": "2026-12-25",
+  "verifiedNote": "Read USAJOBS announcement 896212400 on 2026-12-25: accepting applications, open 12/10/2026 to 12/28/2026 or until 100 applications are received, open to the public, Bethesda MD, GS-15 $173,146-$197,200, not telework eligible, not remote, permanent, non-supervisory, travel 25% or less, high-level clearance required.",
+  "fit": {
+   "leadership": 3,
+   "domain": 3,
+   "remote": 3,
+   "comp": 3,
+   "industry": 5
+  },
+  "fitNotes": {
+   "leadership": "Non-supervisory GS-15 leading complex projects and control gates.",
+   "domain": "Project, budget and risk management match; data and AI is the gap.",
+   "remote": "Announcement says telework eligible: No, and remote job: No; located in Bethesda, MD.",
+   "comp": "GS-15 range $173,146-$197,200; the maximum clears the track floor and the start is just below it.",
+   "industry": "Intelligence community headquarters."
+  },
+  "intel": {
+   "size": "Not determined",
+   "hq": "Not determined",
+   "remotePolicy": "No telework per announcement",
+   "news": "Not determined",
+   "levelHistory": "Not determined"
+  }
+ },
+ {
+  "id": 49,
   "key": "caci--deputy-program-manager--chantilly-va",
   "track": "PM / RMF",
   "score": 69,
@@ -1948,9 +2277,9 @@
   "posted": "2026-12-15",
   "postedDate": "2026-12-15",
   "expiresOn": "",
-  "verified": "2026-12-21",
-  "lastVerified": "2026-12-21",
-  "verifiedNote": "Read the CACI Workday posting via tenant CXS 2026-12-16: canApply true, start date 2026-12-15, Chantilly VA, remoteType Onsite, no travel, active clearance required to begin, 10+ years IT program management, posted range $94,400-$198,200. Re-verified 2026-12-21: CACI Workday CXS canApply true; location and posted range unchanged.",
+  "verified": "2026-12-25",
+  "lastVerified": "2026-12-25",
+  "verifiedNote": "Read the CACI Workday posting via tenant CXS 2026-12-16: canApply true, start date 2026-12-15, Chantilly VA, remoteType Onsite, no travel, active clearance required to begin, 10+ years IT program management, posted range $94,400-$198,200. Re-verified 2026-12-21: CACI Workday CXS canApply true; location and posted range unchanged. Re-verified 2026-12-25: CACI Workday CXS canApply true; Onsite, Chantilly VA; $94,400-$198,200.",
   "fit": {
    "leadership": 3,
    "domain": 3,
@@ -1974,7 +2303,7 @@
   }
  },
  {
-  "id": 43,
+  "id": 50,
   "key": "northrop-grumman--manager-programs-2--annapolis-md",
   "track": "PM / RMF",
   "score": 68,
@@ -1995,9 +2324,9 @@
   "posted": "2026-12-10",
   "postedDate": "2026-12-10",
   "expiresOn": "",
-  "verified": "2026-12-21",
-  "lastVerified": "2026-12-21",
-  "verifiedNote": "Read the Northrop Grumman Workday posting via tenant CXS 2026-12-16: canApply true, start date 2026-12-10, on-site in Annapolis MD, 10% travel, active clearance required for start, 8 years combined leadership and related experience (6 with a masters), 2+ years P&L responsibility, posted range $158,000-$237,000. Re-verified 2026-12-21: Northrop Grumman Workday CXS canApply true; location and posted range unchanged.",
+  "verified": "2026-12-25",
+  "lastVerified": "2026-12-25",
+  "verifiedNote": "Read the Northrop Grumman Workday posting via tenant CXS 2026-12-16: canApply true, start date 2026-12-10, on-site in Annapolis MD, 10% travel, active clearance required for start, 8 years combined leadership and related experience (6 with a masters), 2+ years P&L responsibility, posted range $158,000-$237,000. Re-verified 2026-12-21: Northrop Grumman Workday CXS canApply true; location and posted range unchanged. Re-verified 2026-12-25: Northrop Grumman Workday CXS canApply true; on-site in Annapolis MD; $158,000-$237,000.",
   "fit": {
    "leadership": 3,
    "domain": 2,
@@ -2021,8 +2350,8 @@
   }
  },
  {
-  "verified": "2026-12-21",
-  "lastVerified": "2026-12-21",
+  "verified": "2026-12-25",
+  "lastVerified": "2026-12-25",
   "expiresOn": "",
   "key": "saic--comsec-technical-program-manager--springfield-va",
   "track": "PM / RMF",
@@ -2042,7 +2371,7 @@
   "url": "https://jobs.saic.com/jobs/18556904-comsec-technical-program-manager",
   "notes": "Technical program manager for a communications security program - your INFOSEC and security program background is relevant, but COMSEC specifics are the gap - a single-program seat and a step down in managed scope - onsite in Springfield VA with remote work permitted as needed - your active clearance is a differentiator",
   "posted": "2026-12-08",
-  "verifiedNote": "Read the jobs.saic.com posting 2026-12-21: page live with Apply Now, date posted 2026-12-08, location Springfield VA, onsite with remote work permitted on an as-needed basis (Potential for Remote Work: Hybrid), clearance required, target salary range $180,001-$220,000.",
+  "verifiedNote": "Read the jobs.saic.com posting 2026-12-21: page live with Apply Now, date posted 2026-12-08, location Springfield VA, onsite with remote work permitted on an as-needed basis (Potential for Remote Work: Hybrid), clearance required, target salary range $180,001-$220,000. Re-verified 2026-12-25: jobs.saic.com page live with Apply Now; posted Dec 8, 2026; onsite with remote work permitted as needed; $180,001-$220,000.",
   "fit": {
    "leadership": 3,
    "domain": 3,
@@ -2065,10 +2394,10 @@
    "levelHistory": "Not determined"
   },
   "postedDate": "2026-12-08",
-  "id": 44
+  "id": 51
  },
  {
-  "id": 45,
+  "id": 52,
   "key": "booz-allen--it-project-manager--fort-meade-md",
   "track": "PM / RMF",
   "score": 68,
@@ -2115,54 +2444,54 @@
   }
  },
  {
-  "id": 46,
-  "key": "caci--technical-portfolio-lead-deputy-pm--sterling-va",
+  "id": 53,
+  "key": "parsons--nmcc-pm-and-technical-director--arlington-va",
   "track": "PM / RMF",
-  "score": 67,
-  "title": "Technical Portfolio Lead-Deputy PM",
-  "company": "CACI",
+  "score": 68,
+  "title": "JS CDSIO NMCC PM & Technical Director",
+  "company": "Parsons",
   "sector": "Defense",
   "level": "Senior / Lead",
-  "location": "Sterling, VA",
+  "location": "Arlington, VA",
   "workModel": "Onsite - cleared site",
-  "salary": "$109,800-$241,600 (CACI posted range)",
-  "salaryMin": 109800,
-  "salaryMax": 241600,
+  "salary": "$134,100-$241,400 (posted range)",
+  "salaryMin": 134100,
+  "salaryMax": 241400,
   "roleType": "Program Management",
   "priority": "Stretch",
   "clearance": "Active Required",
-  "url": "https://caci.wd1.myworkdayjobs.com/External/job/Sterling-VA-US/Technical-Portfolio-Lead-Deputy-PM_335364",
-  "notes": "Technical portfolio lead who also serves as Deputy PM of the overall task order on a U.S. Army mission - works with the Chief Engineer, PM and PMO on roadmaps, annual financial plans, risks and opportunities - a deputy seat and a step down in managed scope from a division lead - onsite in Sterling VA, a long drive from Ellicott City - only the top of the posted range clears the track floor - your active clearance is a differentiator",
-  "posted": "2026-11-23",
-  "postedDate": "2026-11-23",
+  "url": "https://parsons.wd5.myworkdayjobs.com/Search/job/US---VA-Arlington/JS-CDSIO-NMCC-PM---Technical-Director_R189822",
+  "notes": "Program lead for a Joint Staff data and AI office, coordinating priorities, requirements and other contractors and briefing general and flag officers - your stakeholder and contractor oversight experience fits and it asks for 15+ years - much of the work is executive coordination, meetings and action tracking, so a step down in managed scope despite the title - data and AI delivery and Joint Staff experience are the gaps - Arlington is a longer commute - the requisition is marked Office - your active clearance is a differentiator",
+  "posted": "2026-12-21",
+  "postedDate": "2026-12-21",
   "expiresOn": "",
-  "verified": "2026-12-23",
-  "lastVerified": "2026-12-23",
-  "verifiedNote": "Read the CACI Workday posting via tenant CXS 2026-11-25: canApply true, start date 2026-11-23, location Sterling VA, Workday remote-type field reads Onsite, travel up to 10% local, posted range $109,800-$241,600, an active clearance is required to start, description is a Technical Project Manager / Deputy Program Manager on a U.S. Army task order. Re-verified via the employer's own posting 2026-11-30: still open (Workday canApply true / SAIC page live), location and posted pay range unchanged. Re-verified via CACI Workday tenant CXS 2026-12-04: still open (canApply true), location and posted pay range unchanged. Re-verified via CACI Workday tenant CXS 2026-12-09: still open (canApply true), location and posted pay range unchanged. Re-verified 2026-12-18: CACI Workday canApply true; start date 2026-11-23; Sterling, VA; Onsite; range $109,800-$241,600. Re-verified 2026-12-23: CACI Workday CXS canApply true; location and posted range unchanged.",
+  "verified": "2026-12-25",
+  "lastVerified": "2026-12-25",
+  "verifiedNote": "Read the Parsons Workday posting via tenant CXS 2026-12-25: canApply true, start date 2026-12-21, Arlington VA, remoteType Office, active clearance required, 15+ years, posted range $134,100-$241,400.",
   "fit": {
    "leadership": 3,
    "domain": 3,
-   "remote": 2,
-   "comp": 3,
+   "remote": 3,
+   "comp": 4,
    "industry": 4
   },
   "fitNotes": {
-   "leadership": "Portfolio lead dual-hatted as Deputy PM of the task order - below division-lead scope.",
-   "domain": "Technical project and program management with financial planning - less cyber risk content than your core background.",
-   "remote": "Requisition is marked Onsite in Sterling, VA with up to 10% local travel - cleared-site, a long drive from Ellicott City.",
-   "comp": "Posted range $109,800-$241,600; the maximum clears the track floor but the range is wide.",
-   "industry": "Defense integrator work on a U.S. Army mission."
+   "leadership": "Coordinates and reviews other contractors for a government division chief; no stated direct team.",
+   "domain": "Program coordination and requirements work overlap; data and AI is the gap.",
+   "remote": "Requisition is marked Office in Arlington, VA; the body does not mention telework.",
+   "comp": "Posted range $134,100-$241,400; the maximum clears the track floor.",
+   "industry": "Joint Staff headquarters support."
   },
   "intel": {
    "size": "Not determined",
-   "hq": "Reston, VA",
-   "remotePolicy": "Requisition marked Onsite in Sterling VA",
+   "hq": "Chantilly, VA",
+   "remotePolicy": "Office per posting",
    "news": "Not determined",
    "levelHistory": "Not determined"
   }
  },
  {
-  "id": 47,
+  "id": 54,
   "key": "leidos--security-control-assessor-representative--alexandria-va",
   "track": "PM / RMF",
   "score": 67,
@@ -2183,9 +2512,9 @@
   "posted": "2026-12-10",
   "postedDate": "2026-12-10",
   "expiresOn": "",
-  "verified": "2026-12-21",
-  "lastVerified": "2026-12-21",
-  "verifiedNote": "Read the Leidos Workday posting via tenant CXS 2026-12-16: canApply true, start date 2026-12-10, Alexandria VA, active clearance required, 8+ years experience with 5+ years A&A, 3+ years as an assessor or validator and 5+ years project management, posted range $111,150-$200,925. The posting does not state a work model. Re-verified 2026-12-21: Leidos Workday CXS canApply true; location and posted range unchanged.",
+  "verified": "2026-12-25",
+  "lastVerified": "2026-12-25",
+  "verifiedNote": "Read the Leidos Workday posting via tenant CXS 2026-12-16: canApply true, start date 2026-12-10, Alexandria VA, active clearance required, 8+ years experience with 5+ years A&A, 3+ years as an assessor or validator and 5+ years project management, posted range $111,150-$200,925. The posting does not state a work model. Re-verified 2026-12-21: Leidos Workday CXS canApply true; location and posted range unchanged. Re-verified 2026-12-25: Leidos Workday CXS canApply true; original posting December 10, 2026; $111,150-$200,925.",
   "fit": {
    "leadership": 2,
    "domain": 5,
@@ -2209,7 +2538,101 @@
   }
  },
  {
-  "id": 48,
+  "id": 55,
+  "key": "northrop-grumman--program-manager-2-mission-and-payload--linthicum-md",
+  "track": "PM / RMF",
+  "score": 67,
+  "title": "Program Manager 2 - Mission and Payload Programs OU",
+  "company": "Northrop Grumman",
+  "sector": "Defense",
+  "level": "Senior / Lead",
+  "location": "Linthicum, MD (or Rolling Meadows, IL)",
+  "workModel": "Onsite - cleared site",
+  "salary": "$158,000-$237,000 (posted range)",
+  "salaryMin": 158000,
+  "salaryMax": 237000,
+  "roleType": "Program Management",
+  "priority": "Stretch",
+  "clearance": "Active Required",
+  "url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Illinois-Rolling-Meadows/Program-Manager-2---Mission-and-Payload-Programs-OU_R10265277",
+  "notes": "Leads national security space programs from proposal through closeout, with cost, schedule, risk, contracts and customer duties - the posting allows Linthicum, a short commute, and requires 100% on-site work - your program and contract management meets the basic qualifications, while space payload hardware and earned value depth are the gaps - asks for 8 years, so a step down in managed scope - your active clearance is a differentiator",
+  "posted": "2026-12-23",
+  "postedDate": "2026-12-23",
+  "expiresOn": "",
+  "verified": "2026-12-25",
+  "lastVerified": "2026-12-25",
+  "verifiedNote": "Read the Northrop Grumman Workday posting via tenant CXS 2026-12-25: canApply true, start date 2026-12-23, based in Rolling Meadows IL or Linthicum MD, 100% on-site, active clearance required at application, bachelors plus 8 years, posted range $158,000-$237,000.",
+  "fit": {
+   "leadership": 3,
+   "domain": 2,
+   "remote": 3,
+   "comp": 4,
+   "industry": 4
+  },
+  "fitNotes": {
+   "leadership": "Leads an integrated program team; smaller scope than a division.",
+   "domain": "Program and contract management overlap; space payload hardware is the gap.",
+   "remote": "Posting says Rolling Meadows, IL or Linthicum, MD and requires 100% on-site work.",
+   "comp": "Posted range $158,000-$237,000; the maximum clears the track floor.",
+   "industry": "National security space at a large prime."
+  },
+  "intel": {
+   "size": "Not determined",
+   "hq": "Falls Church, VA",
+   "remotePolicy": "100% on-site per posting",
+   "news": "Not determined",
+   "levelHistory": "Not determined"
+  }
+ },
+ {
+  "id": 56,
+  "key": "parsons--senior-isso--fort-belvoir-va",
+  "track": "PM / RMF",
+  "score": 67,
+  "title": "Senior Information Systems Security Officer (ISSO)",
+  "company": "Parsons",
+  "sector": "Defense",
+  "level": "Senior / Lead",
+  "location": "Fort Belvoir, VA",
+  "workModel": "Onsite - cleared site",
+  "salary": "$125,100-$225,200 (posted range)",
+  "salaryMin": 125100,
+  "salaryMax": 225200,
+  "roleType": "RMF / A&A",
+  "priority": "Stretch",
+  "clearance": "Active Required",
+  "url": "https://parsons.wd5.myworkdayjobs.com/Search/job/US---VA-Fort-Belvoir/Senior-Information-Systems-Security-Officer--ISSO-_R189477",
+  "notes": "Owns authorization packages, security plans, continuous monitoring and compliance audits for an Army program office - CISSP and your RMF and NIST SP 800-53 background match, with 10+ years asked - hands-on eMASS, ACAS and STIG tool experience is the point to confirm - an individual-contributor seat and a large step down in scope - onsite at Fort Belvoir, a long commute, with a hybrid option that can be requested after a probationary period - your active clearance is a differentiator",
+  "posted": "2026-12-14",
+  "postedDate": "2026-12-14",
+  "expiresOn": "",
+  "verified": "2026-12-25",
+  "lastVerified": "2026-12-25",
+  "verifiedNote": "Read the Parsons Workday posting via tenant CXS 2026-12-25: canApply true, start date 2026-12-14, Fort Belvoir VA, onsite in the customer space with a hybrid option that can be requested after a probationary period, active clearance or eligibility required, 10+ years, posted range $125,100-$225,200.",
+  "fit": {
+   "leadership": 2,
+   "domain": 5,
+   "remote": 3,
+   "comp": 3,
+   "industry": 4
+  },
+  "fitNotes": {
+   "leadership": "Individual contributor with configuration board and documentation leadership duties.",
+   "domain": "RMF, NIST SP 800-53 and authorization package work, core to your background.",
+   "remote": "Posting expects onsite work at Fort Belvoir; hybrid can be requested after a probationary period.",
+   "comp": "Posted range $125,100-$225,200; the maximum clears the track floor.",
+   "industry": "Army program security."
+  },
+  "intel": {
+   "size": "Not determined",
+   "hq": "Chantilly, VA",
+   "remotePolicy": "Onsite; hybrid by request after probation",
+   "news": "Not determined",
+   "levelHistory": "Not determined"
+  }
+ },
+ {
+  "id": 57,
   "key": "booz-allen--technical-program-manager--annapolis-junction-md",
   "track": "PM / RMF",
   "score": 66,
@@ -2256,7 +2679,7 @@
   }
  },
  {
-  "id": 49,
+  "id": 58,
   "key": "caci--information-systems-security-officer-isso--fort-meade-md",
   "track": "PM / RMF",
   "score": 65,
@@ -2303,7 +2726,7 @@
   }
  },
  {
-  "id": 50,
+  "id": 59,
   "key": "saic--information-systems-security-manager--sterling-va",
   "track": "PM / RMF",
   "score": 65,
