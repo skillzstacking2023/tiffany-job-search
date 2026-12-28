@@ -1129,6 +1129,53 @@
   },
   {
     "id": 25,
+    "key": "databricks--senior-staff-security-assurance-engineer-public-sector--remote-us",
+    "track": "PM / RMF",
+    "score": 82,
+    "title": "Senior Staff Security Assurance Engineer - Public Sector",
+    "company": "Databricks",
+    "sector": "Commercial",
+    "level": "Individual Contributor",
+    "location": "Remote - US",
+    "workModel": "Remote",
+    "salary": "$155,800-$267,850 across four US pay zones",
+    "salaryMin": 155800,
+    "salaryMax": 214300,
+    "roleType": "RMF / A&A",
+    "priority": "Medium",
+    "clearance": "Eligible/Sponsor",
+    "url": "https://www.databricks.com/company/careers/security/senior-staff-security-assurance-engineer---public-sector-8811715002",
+    "notes": "100% remote individual contributor role - leads federal and defense cloud authorizations (FedRAMP, DoW impact levels, CJIS, classified regions) and works directly with authorizing officials - your RMF, NIST 800-53 and assessment background is a strong match, and CISSP is a listed certification - the gap to address is leading a FedRAMP High or DoW IL5 authorization from start to finish at a cloud provider - pay depends on zone and the posting does not list the Maryland zone, so ask first - your active clearance is a differentiator",
+    "posted": "2026-11-30",
+    "postedDate": "2026-11-30",
+    "expiresOn": "",
+    "verified": "2026-12-28",
+    "lastVerified": "2026-12-28",
+    "verifiedNote": "Read the Databricks posting on databricks.com and the Greenhouse board API 2026-12-28: open with Apply now, first published 2026-11-30, Remote - Virginia, Remote - Washington D.C. and United States, says candidates in other US locations will be considered, stated individual contributor, 12+ years, pay zones from $155,800-$214,300 (Zone 4) to $194,800-$267,850 (Zone 1). Salary fields use Zone 4, the lowest.",
+    "fit": {
+      "leadership": 3,
+      "domain": 5,
+      "remote": 5,
+      "comp": 4,
+      "industry": 4
+    },
+    "fitNotes": {
+      "leadership": "Posting states individual contributor reporting to a senior manager; mentors staff engineers and briefs the CISO.",
+      "domain": "NIST RMF, 800-53, authorizing officials and classified accreditation are core overlap; cloud-provider authorization is the gap.",
+      "remote": "Location field lists Remote - Virginia, Remote - Washington D.C. and United States; other US locations are considered.",
+      "comp": "Every published zone tops out above the track floor; the lowest zone is $155,800-$214,300.",
+      "industry": "Cloud data platform selling to federal and defense customers."
+    },
+    "intel": {
+      "size": "Not determined",
+      "hq": "Not determined",
+      "remotePolicy": "Remote per posting",
+      "news": "Not determined",
+      "levelHistory": "Not determined"
+    }
+  },
+  {
+    "id": 26,
     "key": "leidos--program-manager--fort-meade-md-r-00199390",
     "track": "PM / RMF",
     "score": 81,
@@ -1175,7 +1222,7 @@
     }
   },
   {
-    "id": 26,
+    "id": 27,
     "key": "dcsa--it-technical-program-manager--hanover-md",
     "track": "PM / RMF",
     "score": 80,
@@ -1222,7 +1269,7 @@
     }
   },
   {
-    "id": 27,
+    "id": 28,
     "key": "caci--deputy-program-manager--annapolis-junction-md-336511",
     "track": "PM / RMF",
     "score": 80,
@@ -1269,7 +1316,54 @@
     }
   },
   {
-    "id": 28,
+    "id": 29,
+    "key": "cadence-solutions--staff-grc-manager--remote-us",
+    "track": "PM / RMF",
+    "score": 80,
+    "title": "Staff GRC Manager",
+    "company": "Cadence Solutions",
+    "sector": "Healthcare",
+    "level": "Individual Contributor",
+    "location": "Remote - US",
+    "workModel": "Remote",
+    "salary": "$200,000-$300,000 base plus equity",
+    "salaryMin": 200000,
+    "salaryMax": 300000,
+    "roleType": "GRC / Risk",
+    "priority": "Medium",
+    "clearance": "None",
+    "url": "https://job-boards.greenhouse.io/solutions/jobs/4733187006",
+    "notes": "100% remote individual contributor role - owns the GRC roadmap, control framework, risk register, audits and third-party risk for a healthcare AI company - your risk leadership and controls background exceeds the 8-year requirement - the whole range is above the track floor - the gaps are SOC 2 or ISO 27001 audit ownership, HIPAA and startup experience - no people to manage, so a step down in managed scope",
+    "posted": "2026-12-01",
+    "postedDate": "2026-12-01",
+    "expiresOn": "",
+    "verified": "2026-12-28",
+    "lastVerified": "2026-12-28",
+    "verifiedNote": "Read the Cadence posting via the Greenhouse board API 2026-12-28: on the live board, first published 2026-12-01, location Remote, benefits list Fully remote, stated hands-on individual contributor role, 8+ years, base $200,000-$300,000.",
+    "fit": {
+      "leadership": 3,
+      "domain": 4,
+      "remote": 5,
+      "comp": 5,
+      "industry": 3
+    },
+    "fitNotes": {
+      "leadership": "Posting states a hands-on individual contributor role that owns program direction and execution.",
+      "domain": "GRC, risk register and audits overlap; SOC 2 and HIPAA are the newer frameworks.",
+      "remote": "Location is Remote and the benefits list says Fully remote.",
+      "comp": "Base $200,000-$300,000; the entire range is above the track floor.",
+      "industry": "Healthcare technology; your background is mostly federal."
+    },
+    "intel": {
+      "size": "Not determined",
+      "hq": "Not determined",
+      "remotePolicy": "Fully remote per posting",
+      "news": "Not determined",
+      "levelHistory": "Not determined"
+    }
+  },
+  {
+    "id": 30,
     "key": "gdit--senior-program-manager--washington-dc-rq232496",
     "track": "PM / RMF",
     "score": 78,
@@ -1316,7 +1410,7 @@
     }
   },
   {
-    "id": 29,
+    "id": 31,
     "key": "disa--it-project-manager-plcypln-infosec--fort-meade-md",
     "track": "PM / RMF",
     "score": 78,
@@ -1363,14 +1457,14 @@
     }
   },
   {
-    "id": 30,
+    "id": 32,
     "key": "stripe--security-grc-staff-program-manager--remote-us",
     "track": "PM / RMF",
     "score": 77,
     "title": "Security GRC, Staff Program Manager",
     "company": "Stripe",
     "sector": "Commercial",
-    "level": "Senior / Lead",
+    "level": "Individual Contributor",
     "location": "Remote - US",
     "workModel": "Remote",
     "salary": "$193,600-$290,400 base",
@@ -1410,7 +1504,7 @@
     }
   },
   {
-    "id": 31,
+    "id": 33,
     "key": "caci--program-manager-hr-modernization--reston-va",
     "track": "PM / RMF",
     "score": 77,
@@ -1457,7 +1551,7 @@
     }
   },
   {
-    "id": 32,
+    "id": 34,
     "key": "caci--distinguished-advisor-strategic-program-execution--reston-va-335563",
     "track": "PM / RMF",
     "score": 77,
@@ -1548,17 +1642,17 @@
       "levelHistory": "Not determined"
     },
     "postedDate": "2026-12-18",
-    "id": 33
+    "id": 35
   },
   {
-    "id": 34,
+    "id": 36,
     "key": "stripe--staff-program-manager-security-business-enablement--remote-us",
     "track": "PM / RMF",
     "score": 75,
     "title": "Staff Program Manager, Security Business Enablement",
     "company": "Stripe",
     "sector": "Commercial",
-    "level": "Senior / Lead",
+    "level": "Individual Contributor",
     "location": "Remote - US",
     "workModel": "Remote",
     "salary": "$193,600-$290,400 base",
@@ -1598,7 +1692,7 @@
     }
   },
   {
-    "id": 35,
+    "id": 37,
     "key": "leidos--deputy-program-manager--annapolis-junction-md",
     "track": "PM / RMF",
     "score": 74,
@@ -1645,7 +1739,7 @@
     }
   },
   {
-    "id": 36,
+    "id": 38,
     "key": "leidos--program-manager--gaithersburg-md",
     "track": "PM / RMF",
     "score": 74,
@@ -1692,7 +1786,7 @@
     }
   },
   {
-    "id": 37,
+    "id": 39,
     "key": "snowflake--technical-program-manager-national-security--mclean-va",
     "track": "PM / RMF",
     "score": 74,
@@ -1739,7 +1833,54 @@
     }
   },
   {
-    "id": 38,
+    "id": 40,
+    "key": "gdit--cybersecurity-architect-senior-principal--remote-us-rq234459",
+    "track": "PM / RMF",
+    "score": 74,
+    "title": "Cybersecurity Architect Senior Principal",
+    "company": "GDIT",
+    "sector": "Defense",
+    "level": "Individual Contributor",
+    "location": "Remote - US",
+    "workModel": "Remote",
+    "salary": "$172,999-$234,057 (likely range)",
+    "salaryMin": 172999,
+    "salaryMax": 234057,
+    "roleType": "Cybersecurity",
+    "priority": "Stretch",
+    "clearance": "Active Required",
+    "url": "https://gdit.wd5.myworkdayjobs.com/External_Career_Site/job/Any-Location--Remote/Cybersecurity-Architect-Senior-Principal_RQ234459",
+    "notes": "100% remote individual contributor role on a defense Zero Trust program - leads RMF work toward an authorization and briefs the government customer on cyber risk - your RMF, ICAM and risk background fits and CISSP is a listed certification - the gap is hands-on architecture: Zero Trust tools, microsegmentation and cloud security design - no direct reports - your active clearance exceeds the minimum",
+    "posted": "2026-12-21",
+    "postedDate": "2026-12-21",
+    "expiresOn": "",
+    "verified": "2026-12-28",
+    "lastVerified": "2026-12-28",
+    "verifiedNote": "Read the GDIT Workday posting via tenant CXS 2026-12-28: canApply true, start date 2026-12-21, Any Location / Remote, Telecommuting Options Remote, active clearance required, 10+ years, IAT Level III certification, likely range $172,999-$234,057.",
+    "fit": {
+      "leadership": 2,
+      "domain": 4,
+      "remote": 5,
+      "comp": 4,
+      "industry": 5
+    },
+    "fitNotes": {
+      "leadership": "Mentors junior staff; no direct reports stated.",
+      "domain": "RMF, authorization and risk are core overlap; Zero Trust engineering depth is the gap.",
+      "remote": "Posting lists Any Location / Remote with Telecommuting Options as Remote.",
+      "comp": "Likely range $172,999-$234,057; nearly all of it clears the track floor.",
+      "industry": "Defense Zero Trust program at a large integrator."
+    },
+    "intel": {
+      "size": "Not determined",
+      "hq": "Falls Church, VA",
+      "remotePolicy": "Remote per posting",
+      "news": "Not determined",
+      "levelHistory": "Not determined"
+    }
+  },
+  {
+    "id": 41,
     "key": "booz-allen--ai-program-manager--arlington-va",
     "track": "PM / RMF",
     "score": 73,
@@ -1786,7 +1927,7 @@
     }
   },
   {
-    "id": 39,
+    "id": 42,
     "key": "inscom--supervisory-it-specialist-infosec--fort-belvoir-va",
     "track": "PM / RMF",
     "score": 73,
@@ -1833,7 +1974,7 @@
     }
   },
   {
-    "id": 40,
+    "id": 43,
     "key": "caci--technical-program-manager--annapolis-junction-md",
     "track": "PM / RMF",
     "score": 72,
@@ -1880,7 +2021,7 @@
     }
   },
   {
-    "id": 41,
+    "id": 44,
     "key": "booz-allen--cybersecurity-sme-lead--fort-belvoir-va",
     "track": "PM / RMF",
     "score": 72,
@@ -1927,7 +2068,7 @@
     }
   },
   {
-    "id": 42,
+    "id": 45,
     "key": "saic--program-manager--mclean-va",
     "track": "PM / RMF",
     "score": 72,
@@ -1974,7 +2115,7 @@
     }
   },
   {
-    "id": 43,
+    "id": 46,
     "key": "booz-allen--cybersecurity-risk-management-team-lead--alexandria-va",
     "track": "PM / RMF",
     "score": 72,
@@ -2021,7 +2162,7 @@
     }
   },
   {
-    "id": 44,
+    "id": 47,
     "key": "leidos--delivery-order-sr-project-manager-cam--annapolis-junction-md-r-00198179",
     "track": "PM / RMF",
     "score": 72,
@@ -2068,7 +2209,7 @@
     }
   },
   {
-    "id": 45,
+    "id": 48,
     "key": "leidos--project-manager--alexandria-va-r-00199516",
     "track": "PM / RMF",
     "score": 72,
@@ -2115,7 +2256,7 @@
     }
   },
   {
-    "id": 46,
+    "id": 49,
     "key": "booz-allen--information-system-security-assessor--herndon-va",
     "track": "PM / RMF",
     "score": 72,
@@ -2162,7 +2303,7 @@
     }
   },
   {
-    "id": 47,
+    "id": 50,
     "key": "gdit--deputy-program-manager--washington-dc-rq234577",
     "track": "PM / RMF",
     "score": 72,
@@ -2209,14 +2350,14 @@
     }
   },
   {
-    "id": 48,
+    "id": 51,
     "key": "gitlab--senior-program-manager-enterprise-technology-and-ai--remote-us",
     "track": "PM / RMF",
     "score": 71,
     "title": "Senior Program Manager, Enterprise Technology & AI",
     "company": "GitLab",
     "sector": "Commercial",
-    "level": "Senior / Lead",
+    "level": "Individual Contributor",
     "location": "Remote - US",
     "workModel": "Remote",
     "salary": "$91,800-$213,600 base (posted US range)",
@@ -2256,7 +2397,7 @@
     }
   },
   {
-    "id": 49,
+    "id": 52,
     "key": "leidos--sr-project-manager-business-and-earned-value--annapolis-junction-md",
     "track": "PM / RMF",
     "score": 71,
@@ -2303,7 +2444,7 @@
     }
   },
   {
-    "id": 50,
+    "id": 53,
     "key": "gdit--security-control-assessor--bethesda-md-rq232986",
     "track": "PM / RMF",
     "score": 71,
@@ -2350,7 +2491,7 @@
     }
   },
   {
-    "id": 51,
+    "id": 54,
     "key": "caci--it-project-manager--washington-dc-335920",
     "track": "PM / RMF",
     "score": 71,
@@ -2397,7 +2538,54 @@
     }
   },
   {
-    "id": 52,
+    "id": 55,
+    "key": "plenful--senior-manager-technical-security-and-compliance--remote-us",
+    "track": "PM / RMF",
+    "score": 71,
+    "title": "Senior Manager, Technical Security & Compliance",
+    "company": "Plenful",
+    "sector": "Healthcare",
+    "level": "Individual Contributor",
+    "location": "Remote - US",
+    "workModel": "Remote",
+    "salary": "$200,000-$255,000 plus equity",
+    "salaryMin": 200000,
+    "salaryMax": 255000,
+    "roleType": "GRC / Risk",
+    "priority": "Stretch",
+    "clearance": "None",
+    "url": "https://jobs.ashbyhq.com/plenful/4576f750-e8a0-4b26-a065-195986ee48e6",
+    "notes": "Remote role that sits inside the Legal team - independently leads security compliance, audits, risk registers, incident readiness and AI governance for a pharmacy software company - your risk and controls background exceeds the 8-year requirement and the whole range is above the track floor - the gap is privacy law: HIPAA and state privacy rules - no direct reports are stated despite the title",
+    "posted": "2026-12-08",
+    "postedDate": "2026-12-08",
+    "expiresOn": "",
+    "verified": "2026-12-28",
+    "lastVerified": "2026-12-28",
+    "verifiedNote": "Read the Plenful posting via the Ashby board API 2026-12-28: listed, published 2026-12-08, location Remote, workplace type Remote, company says remote-first, 8+ years, $200K-$255K, no direct reports stated.",
+    "fit": {
+      "leadership": 2,
+      "domain": 4,
+      "remote": 4,
+      "comp": 5,
+      "industry": 3
+    },
+    "fitNotes": {
+      "leadership": "Posting says independently lead compliance programs; no direct reports stated.",
+      "domain": "Technical GRC, risk and audits overlap; privacy law is the gap.",
+      "remote": "Workplace type is Remote; the benefits text says remote-first and that separate hybrid roles attend an office weekly.",
+      "comp": "$200,000-$255,000; the entire range is above the track floor.",
+      "industry": "Healthcare pharmacy software; your background is mostly federal."
+    },
+    "intel": {
+      "size": "Not determined",
+      "hq": "Not determined",
+      "remotePolicy": "Remote-first per posting",
+      "news": "Not determined",
+      "levelHistory": "Not determined"
+    }
+  },
+  {
+    "id": 56,
     "key": "leidos--navy-deputy-program-manager-program-execution--suitland-md",
     "track": "PM / RMF",
     "score": 70,
@@ -2444,14 +2632,14 @@
     }
   },
   {
-    "id": 53,
+    "id": 57,
     "key": "caci--senior-information-system-security-officer--remote-us",
     "track": "PM / RMF",
     "score": 70,
     "title": "Senior Information System Security Officer (ISSO)",
     "company": "CACI",
     "sector": "Defense",
-    "level": "Senior / Lead",
+    "level": "Individual Contributor",
     "location": "Remote - US",
     "workModel": "Remote",
     "salary": "$90,300-$189,600 (CACI posted range)",
@@ -2465,9 +2653,9 @@
     "posted": "2026-12-11",
     "postedDate": "2026-12-11",
     "expiresOn": "",
-    "verified": "2026-12-25",
-    "lastVerified": "2026-12-25",
-    "verifiedNote": "Read the CACI Workday posting via tenant CXS 2026-12-16: canApply true, start date 2026-12-11, Remote (Any State), remoteType Remote, no travel, no clearance required to start, 7+ years in information security, posted range $90,300-$189,600. Re-verified 2026-12-21: CACI Workday CXS canApply true; location and posted range unchanged. Re-verified 2026-12-25: CACI Workday CXS canApply true; Remote (Any State); $90,300-$189,600.",
+    "verified": "2026-12-28",
+    "lastVerified": "2026-12-28",
+    "verifiedNote": "Read the CACI Workday posting via tenant CXS 2026-12-16: canApply true, start date 2026-12-11, Remote (Any State), remoteType Remote, no travel, no clearance required to start, 7+ years in information security, posted range $90,300-$189,600. Re-verified 2026-12-21: CACI Workday CXS canApply true; location and posted range unchanged. Re-verified 2026-12-25: CACI Workday CXS canApply true; Remote (Any State); $90,300-$189,600. Re-verified 2026-12-28: CACI Workday CXS canApply true; start date 2026-12-11; Remote (Any State); $90,300-$189,600.",
     "fit": {
       "leadership": 2,
       "domain": 5,
@@ -2535,10 +2723,10 @@
       "levelHistory": "Not determined"
     },
     "postedDate": "2026-12-14",
-    "id": 54
+    "id": 58
   },
   {
-    "id": 55,
+    "id": 59,
     "key": "booz-allen--it-project-manager--mclean-va",
     "track": "PM / RMF",
     "score": 70,
@@ -2585,7 +2773,7 @@
     }
   },
   {
-    "id": 56,
+    "id": 60,
     "key": "odni--data-and-super-intelligence-project-manager--bethesda-md",
     "track": "PM / RMF",
     "score": 70,
@@ -2632,14 +2820,14 @@
     }
   },
   {
-    "id": 57,
+    "id": 61,
     "key": "gdit--icam-project-manager-iga--remote-us-rq231164",
     "track": "PM / RMF",
     "score": 70,
     "title": "ICAM Project Manager - Identity Governance & Administration (IGA)",
     "company": "GDIT",
     "sector": "Defense",
-    "level": "Senior / Lead",
+    "level": "Individual Contributor",
     "location": "Remote - US",
     "workModel": "Remote",
     "salary": "$131,750-$178,250 (likely range)",
@@ -2679,7 +2867,7 @@
     }
   },
   {
-    "id": 58,
+    "id": 62,
     "key": "booz-allen--undersea-systems-deputy-cyber-project-manager--washington-dc",
     "track": "PM / RMF",
     "score": 70,
@@ -2726,7 +2914,7 @@
     }
   },
   {
-    "id": 59,
+    "id": 63,
     "key": "caci--deputy-program-manager--chantilly-va",
     "track": "PM / RMF",
     "score": 69,
@@ -2773,7 +2961,7 @@
     }
   },
   {
-    "id": 60,
+    "id": 64,
     "key": "parsons--joint-staff-program-manager-j7--arlington-va",
     "track": "PM / RMF",
     "score": 69,
@@ -2820,7 +3008,54 @@
     }
   },
   {
-    "id": 61,
+    "id": 65,
+    "key": "caci--information-system-security-officer--remote-us-335786",
+    "track": "PM / RMF",
+    "score": 69,
+    "title": "Information System Security Officer (ISSO)",
+    "company": "CACI",
+    "sector": "Defense",
+    "level": "Individual Contributor",
+    "location": "Remote - US",
+    "workModel": "Remote",
+    "salary": "$90,300-$189,600 (posted range)",
+    "salaryMin": 90300,
+    "salaryMax": 189600,
+    "roleType": "RMF / A&A",
+    "priority": "Stretch",
+    "clearance": "None",
+    "url": "https://caci.wd1.myworkdayjobs.com/External/job/Remote-Any-State/Information-System-Security-Officer--ISSO-_335786",
+    "notes": "100% remote individual contributor role for DHS headquarters - full RMF work, security plans, POA&Ms and authorization packages - your documentation and assessment background matches directly and CISSP is a desired credential - only the top of the range clears the track floor - a large step down in managed scope - CACI also lists a senior version of this seat with the same published pay, so consider that one first",
+    "posted": "2026-12-11",
+    "postedDate": "2026-12-11",
+    "expiresOn": "",
+    "verified": "2026-12-28",
+    "lastVerified": "2026-12-28",
+    "verifiedNote": "Read the CACI Workday posting via tenant CXS 2026-12-28: canApply true, start date 2026-12-11, Remote (Any State), remoteType Remote, no clearance required to start, bachelors plus 7 years, no travel, range $90,300-$189,600.",
+    "fit": {
+      "leadership": 1,
+      "domain": 5,
+      "remote": 5,
+      "comp": 2,
+      "industry": 5
+    },
+    "fitNotes": {
+      "leadership": "Individual contributor; single point of contact for assigned systems.",
+      "domain": "RMF, NIST 800-53, security plans and POA&Ms are core overlap.",
+      "remote": "Workday lists Remote (Any State) with remote type Remote and no travel.",
+      "comp": "Posted range $90,300-$189,600; only the top clears the track floor.",
+      "industry": "Homeland security headquarters systems."
+    },
+    "intel": {
+      "size": "Not determined",
+      "hq": "Reston, VA",
+      "remotePolicy": "Remote per posting",
+      "news": "Not determined",
+      "levelHistory": "Not determined"
+    }
+  },
+  {
+    "id": 66,
     "key": "northrop-grumman--manager-programs-2--annapolis-md",
     "track": "PM / RMF",
     "score": 68,
@@ -2911,10 +3146,10 @@
       "levelHistory": "Not determined"
     },
     "postedDate": "2026-12-08",
-    "id": 62
+    "id": 67
   },
   {
-    "id": 63,
+    "id": 68,
     "key": "booz-allen--it-project-manager--fort-meade-md",
     "track": "PM / RMF",
     "score": 68,
@@ -2961,7 +3196,7 @@
     }
   },
   {
-    "id": 64,
+    "id": 69,
     "key": "parsons--nmcc-pm-and-technical-director--arlington-va",
     "track": "PM / RMF",
     "score": 68,
@@ -3008,7 +3243,7 @@
     }
   },
   {
-    "id": 65,
+    "id": 70,
     "key": "gdit--information-systems-security-officer--herndon-va-rq233575",
     "track": "PM / RMF",
     "score": 68,
@@ -3055,7 +3290,7 @@
     }
   },
   {
-    "id": 66,
+    "id": 71,
     "key": "dhs-ia--supervisory-it-specialist-data-management-branch-chief--bethesda-md",
     "track": "PM / RMF",
     "score": 68,
@@ -3102,7 +3337,54 @@
     }
   },
   {
-    "id": 67,
+    "id": 72,
+    "key": "onebrief--senior-grc-platform-architect--remote-us",
+    "track": "PM / RMF",
+    "score": 68,
+    "title": "Senior Governance, Risk, & Compliance Platform Architect",
+    "company": "Onebrief",
+    "sector": "Defense",
+    "level": "Individual Contributor",
+    "location": "Remote - US",
+    "workModel": "Remote",
+    "salary": "$180,000-$200,000",
+    "salaryMin": 180000,
+    "salaryMax": 200000,
+    "roleType": "GRC / Risk",
+    "priority": "Stretch",
+    "clearance": "Active Required",
+    "url": "https://jobs.ashbyhq.com/onebrief/a4fbdbf2-555a-4052-bc7a-deb17aedad8c",
+    "notes": "Remote individual contributor role advising engineers on cloud security and compliance for military planning software - your NIST 800-53, RMF and assessment background fits and CISSP is a preferred credential - the gap is required: three years as a cloud security architect, plus policy written as code - the whole range is above the track floor - your active clearance meets the requirement",
+    "posted": "2026-12-15",
+    "postedDate": "2026-12-15",
+    "expiresOn": "",
+    "verified": "2026-12-28",
+    "lastVerified": "2026-12-28",
+    "verifiedNote": "Read the Onebrief posting via the Ashby board API 2026-12-28: listed, published 2026-12-15, United States Remote, workplace type Remote, active clearance required, 7+ years including 3+ as a cloud security architect, $180K-$200K.",
+    "fit": {
+      "leadership": 2,
+      "domain": 3,
+      "remote": 5,
+      "comp": 4,
+      "industry": 5
+    },
+    "fitNotes": {
+      "leadership": "Advisory role; no direct reports stated.",
+      "domain": "Control frameworks and assessments overlap; cloud architecture in AWS or GCP is the gap.",
+      "remote": "Location is United States - Remote with workplace type Remote.",
+      "comp": "$180,000-$200,000; the entire range is above the track floor.",
+      "industry": "Defense software company."
+    },
+    "intel": {
+      "size": "Not determined",
+      "hq": "Not determined",
+      "remotePolicy": "Remote per posting",
+      "news": "Not determined",
+      "levelHistory": "Not determined"
+    }
+  },
+  {
+    "id": 73,
     "key": "leidos--security-control-assessor-representative--alexandria-va",
     "track": "PM / RMF",
     "score": 67,
@@ -3149,7 +3431,7 @@
     }
   },
   {
-    "id": 68,
+    "id": 74,
     "key": "northrop-grumman--program-manager-2-mission-and-payload--linthicum-md",
     "track": "PM / RMF",
     "score": 67,
@@ -3196,7 +3478,7 @@
     }
   },
   {
-    "id": 69,
+    "id": 75,
     "key": "parsons--senior-isso--fort-belvoir-va",
     "track": "PM / RMF",
     "score": 67,
@@ -3243,7 +3525,7 @@
     }
   },
   {
-    "id": 70,
+    "id": 76,
     "key": "parsons--information-system-security-officer--springfield-va",
     "track": "PM / RMF",
     "score": 67,
@@ -3290,7 +3572,7 @@
     }
   },
   {
-    "id": 71,
+    "id": 77,
     "key": "booz-allen--it-project-manager--herndon-va-r0255877",
     "track": "PM / RMF",
     "score": 67,
@@ -3337,7 +3619,7 @@
     }
   },
   {
-    "id": 72,
+    "id": 78,
     "key": "booz-allen--hris-project-manager--chantilly-va",
     "track": "PM / RMF",
     "score": 66,
@@ -3384,7 +3666,148 @@
     }
   },
   {
-    "id": 73,
+    "id": 79,
+    "key": "meadow--grc-and-security-lead--remote-us",
+    "track": "PM / RMF",
+    "score": 66,
+    "title": "GRC & Security Lead",
+    "company": "Meadow",
+    "sector": "Commercial",
+    "level": "Individual Contributor",
+    "location": "Remote - US",
+    "workModel": "Remote",
+    "salary": "$150,450-$197,000",
+    "salaryMin": 150450,
+    "salaryMax": 197000,
+    "roleType": "GRC / Risk",
+    "priority": "Stretch",
+    "clearance": "None",
+    "url": "https://jobs.ashbyhq.com/meadow/74a6403c-cb9f-40c3-9617-36928b81834e",
+    "notes": "Remote individual contributor role building the compliance program at a small higher-education payments company - policies, risk register, vendor reviews and audits - your governance and risk background fits - the gaps are SOC 2 and PCI DSS ownership and reading code and AWS settings yourself - about 20% of the work is security and IT administration - a large step down in scope and the range starts below the track floor",
+    "posted": "2026-12-24",
+    "postedDate": "2026-12-24",
+    "expiresOn": "",
+    "verified": "2026-12-28",
+    "lastVerified": "2026-12-28",
+    "verifiedNote": "Read the Meadow posting via the Ashby board API 2026-12-28: listed, published 2026-12-24, United States (Remote), workplace type Remote, SOC 2 and PCI DSS ownership, expected salary $150,450-$197,000.",
+    "fit": {
+      "leadership": 2,
+      "domain": 3,
+      "remote": 5,
+      "comp": 3,
+      "industry": 2
+    },
+    "fitNotes": {
+      "leadership": "Owns the program alone; no direct reports stated.",
+      "domain": "Governance and risk overlap; PCI DSS, SOC 2 and hands-on cloud review are gaps.",
+      "remote": "Location is United States (Remote) with workplace type Remote.",
+      "comp": "$150,450-$197,000; the maximum clears the track floor and the start is below it.",
+      "industry": "Higher-education payments startup."
+    },
+    "intel": {
+      "size": "Not determined",
+      "hq": "Not determined",
+      "remotePolicy": "Remote per posting",
+      "news": "Not determined",
+      "levelHistory": "Not determined"
+    }
+  },
+  {
+    "id": 80,
+    "key": "gdit--icam-project-manager-enterprise-identity-services--remote-us-rq231159",
+    "track": "PM / RMF",
+    "score": 66,
+    "title": "ICAM Project Manager - Enterprise Identity Services",
+    "company": "GDIT",
+    "sector": "Defense",
+    "level": "Individual Contributor",
+    "location": "Remote - US",
+    "workModel": "Remote",
+    "salary": "$131,750-$178,250 (likely range)",
+    "salaryMin": 131750,
+    "salaryMax": 178250,
+    "roleType": "Project Management",
+    "priority": "Stretch",
+    "clearance": "Active Required",
+    "url": "https://gdit.wd5.myworkdayjobs.com/External_Career_Site/job/Any-Location--Remote/ICAM-Project-Manager---Enterprise-Identity-Services_RQ231159-1",
+    "notes": "100% remote individual contributor role managing identity data projects on the defense ICAM program - your ICAM and program delivery background fits - the gap is required: strong knowledge of Radiant Logic identity software - asks for five years, so a large step down, and only the top of the range clears the track floor - the governance version of this job on this board is the closer match - your active clearance exceeds the minimum",
+    "posted": "2026-12-17",
+    "postedDate": "2026-12-17",
+    "expiresOn": "",
+    "verified": "2026-12-28",
+    "lastVerified": "2026-12-28",
+    "verifiedNote": "Read the GDIT Workday posting via tenant CXS 2026-12-28: canApply true, start date 2026-12-17, body says fully remote position, active clearance required, 5+ years, Radiant Logic knowledge required, likely range $131,750-$178,250.",
+    "fit": {
+      "leadership": 2,
+      "domain": 4,
+      "remote": 5,
+      "comp": 2,
+      "industry": 5
+    },
+    "fitNotes": {
+      "leadership": "Coordinates engineering teams; no direct reports stated.",
+      "domain": "ICAM and entitlement governance overlap; Radiant Logic is a specific product gap.",
+      "remote": "Posting says this is a fully remote position; travel less than 10%.",
+      "comp": "Likely range $131,750-$178,250; only the top clears the track floor.",
+      "industry": "Defense identity program at a large integrator."
+    },
+    "intel": {
+      "size": "Not determined",
+      "hq": "Falls Church, VA",
+      "remotePolicy": "Fully remote per posting",
+      "news": "Not determined",
+      "levelHistory": "Not determined"
+    }
+  },
+  {
+    "id": 81,
+    "key": "leidos--security-engineer-va-atlas--remote-us-r-00198386",
+    "track": "PM / RMF",
+    "score": 66,
+    "title": "Security Engineer",
+    "company": "Leidos",
+    "sector": "Healthcare",
+    "level": "Individual Contributor",
+    "location": "Remote - US",
+    "workModel": "Remote",
+    "salary": "$135,250-$244,400 (posted range)",
+    "salaryMin": 135250,
+    "salaryMax": 244400,
+    "roleType": "RMF / A&A",
+    "priority": "Stretch",
+    "clearance": "None",
+    "url": "https://leidos.wd5.myworkdayjobs.com/External/job/6314-RemoteTeleworker-US/Security-Engineer_R-00198386-1",
+    "notes": "Remote individual contributor role leading RMF and authorization work for a Veterans Affairs data and AI platform - your RMF, 800-53 and assessment background fits, and Eastern Time hours suit you - the gap is required hands-on Azure security: networks, secrets and controls built into code - contingent upon contract award - DC-area candidates preferred, with occasional program travel - no direct reports stated",
+    "posted": "2026-12-04",
+    "postedDate": "2026-12-04",
+    "expiresOn": "",
+    "verified": "2026-12-28",
+    "lastVerified": "2026-12-28",
+    "verifiedNote": "Read the Leidos Workday posting via tenant CXS 2026-12-28: canApply true, original posting December 4, 2026, Remote/Teleworker US, body says remote within CONUS with DC metro candidates preferred, Eastern Time hours, 12+ years with 5+ in cloud security, contingent upon award, range $135,250-$244,400.",
+    "fit": {
+      "leadership": 2,
+      "domain": 3,
+      "remote": 5,
+      "comp": 3,
+      "industry": 4
+    },
+    "fitNotes": {
+      "leadership": "Leads security engineering work; no direct reports stated.",
+      "domain": "RMF, 800-53 controls and authorization evidence overlap; hands-on Azure engineering is the gap.",
+      "remote": "Posting says remote within CONUS, Eastern Time hours and occasional program travel.",
+      "comp": "Posted range $135,250-$244,400; the maximum clears the track floor and the start is below it.",
+      "industry": "Veterans health IT at a large integrator."
+    },
+    "intel": {
+      "size": "Not determined",
+      "hq": "Reston, VA",
+      "remotePolicy": "Remote per posting",
+      "news": "Not determined",
+      "levelHistory": "Not determined"
+    }
+  },
+  {
+    "id": 82,
     "key": "caci--information-systems-security-officer-isso--fort-meade-md",
     "track": "PM / RMF",
     "score": 65,
@@ -3431,7 +3854,7 @@
     }
   },
   {
-    "id": 74,
+    "id": 83,
     "key": "saic--information-systems-security-manager--sterling-va",
     "track": "PM / RMF",
     "score": 65,
@@ -3478,7 +3901,7 @@
     }
   },
   {
-    "id": 75,
+    "id": 84,
     "key": "northrop-grumman--sr-principal-project-management--annapolis-junction-md",
     "track": "PM / RMF",
     "score": 65,
@@ -3520,6 +3943,53 @@
       "size": "Not determined",
       "hq": "Falls Church, VA",
       "remotePolicy": "Onsite per posting",
+      "news": "Not determined",
+      "levelHistory": "Not determined"
+    }
+  },
+  {
+    "id": 85,
+    "key": "affirm--security-risk-management-operations-lead-third-party--remote-us",
+    "track": "PM / RMF",
+    "score": 65,
+    "title": "Security Risk Management Operations Lead, Third Party Program",
+    "company": "Affirm",
+    "sector": "Commercial",
+    "level": "Individual Contributor",
+    "location": "Remote - US",
+    "workModel": "Remote",
+    "salary": "$146,000-$206,000 base (Maryland tier)",
+    "salaryMin": 146000,
+    "salaryMax": 206000,
+    "roleType": "GRC / Risk",
+    "priority": "Stretch",
+    "clearance": "None",
+    "url": "https://job-boards.greenhouse.io/affirm/jobs/8209365003",
+    "notes": "Remote individual contributor role running security reviews of vendors and partners for a consumer lending company - your controls assessment and risk background fits the core work - the gap is required: working Python and AI coding tools to automate reviews - asks for only five years, so a large step down in scope - expect an offer near the start of the range, which is below the track floor - one in-person onboarding visit",
+    "posted": "2026-12-08",
+    "postedDate": "2026-12-08",
+    "expiresOn": "",
+    "verified": "2026-12-28",
+    "lastVerified": "2026-12-28",
+    "verifiedNote": "Read the Affirm posting via the Greenhouse board API 2026-12-28: on the live board, first published 2026-12-08, Remote US, remote-first, in-person onboarding, 5+ years, base $146,000-$206,000 for states other than CA, WA, NY, NJ and CT.",
+    "fit": {
+      "leadership": 1,
+      "domain": 4,
+      "remote": 5,
+      "comp": 2,
+      "industry": 3
+    },
+    "fitNotes": {
+      "leadership": "No direct reports stated; owns third-party reviews.",
+      "domain": "Security assessments and NIST frameworks overlap; scripting is the gap.",
+      "remote": "Location is Remote US and the company describes itself as remote-first.",
+      "comp": "Range outside five named states is $146,000-$206,000; the maximum clears the track floor.",
+      "industry": "Consumer finance technology."
+    },
+    "intel": {
+      "size": "Not determined",
+      "hq": "Not determined",
+      "remotePolicy": "Remote-first per posting",
       "news": "Not determined",
       "levelHistory": "Not determined"
     }
